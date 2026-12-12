@@ -34,7 +34,7 @@
 <main id="contenido">
 <div class="envoltorio texto">
 <h1 id="parigo-privacy-policy">Parigo privacy policy</h1>
-<p>Last updated: 9 December 2026</p>
+<p>Last updated: 12 December 2026</p>
 <p>This policy applies to Parigo 1.1.1 on iOS (iPhone).</p>
 <h2 id="1-in-short">1. In short</h2>
 <ul>
@@ -322,9 +322,12 @@ other connections on its own.</p>
 permission it may ask for is notifications, and only when you turn on reminders (section 3). To pick a
 file and to send one, it uses the operating system's own file picker and share menu: it only accesses the file you
 choose. When you tap "Paste", Parigo reads the clipboard text to put it in the field; iOS may notify you or ask for
-confirmation when it does. In addition, after copying something sensitive (such as an invitation) or after pasting it,
-Parigo may read the clipboard again only to check whether it is unchanged and clear it (when you leave the screen or
-after one minute). What Parigo reads from the clipboard does not leave the device.</p>
+confirmation when it does. To remove a copy made by the app, Parigo may read the clipboard again only to check
+whether it is still the same text and clear it: after one minute, when the app next starts, and when leaving some
+flows or locking your data. Starting with version 1.1.1, Parigo makes at most three checks per copy. The count is stored on the device and does not reset when the app restarts. If it cannot check the content within that limit, it stops tracking that copy and does
+not read the clipboard again to remove it. The text may remain on the clipboard: you can copy something else to
+replace it. After pasting text, it may also check whether it is unchanged to remove it. What Parigo reads from the
+clipboard does not leave the device.</p>
 <h2 id="12-retention-and-deletion">12. Retention and deletion</h2>
 <p>Your data stays on your device for as long as you keep it there. You can delete it at any time by deleting the app.
 Exported copies you delete yourself wherever you stored them.</p>
