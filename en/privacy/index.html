@@ -34,8 +34,8 @@
 <main id="contenido">
 <div class="envoltorio texto">
 <h1 id="parigo-privacy-policy">Parigo privacy policy</h1>
-<p>Last updated: 12 December 2026</p>
-<p>This policy applies to Parigo 1.1.1 on iOS (iPhone).</p>
+<p>Last updated: 17 December 2026</p>
+<p>This policy applies to Parigo 1.1.1 and 1.2.0 on iOS (iPhone).</p>
 <h2 id="1-in-short">1. In short</h2>
 <ul>
 <li>Parigo is a notebook: a list of expenses and accounts that you enter yourself. <strong>It does not manage your money, does not
@@ -104,7 +104,7 @@ data.</strong></p>
 <p>These are all of Parigo's automatic connections. <strong>None sends the content of your accounts, transactions, descriptions,
 amounts, names, groups, statements or files</strong> to our servers (there are none), to Google or to RevenueCat. Separately,
 there are things you can take out of the device on purpose: a private backup, a CSV or a PDF that you export, a group
-you share, or information you copy to the clipboard. That leaves only if you choose it, and it is explained in sections
+you share, a summary, a payment request, or information you copy to the clipboard. That leaves only if you choose it, and it is explained in sections
 9 and 10. Reminders (section 3) are not a connection: the device itself creates and shows them.</p>
 <p>Before you answer the age question, Parigo does not connect to Google or to RevenueCat. All it can then use over the
 network is the optional exchange-rate lookup (section 8, which asks for permission first) and opening the web pages of
@@ -120,7 +120,7 @@ differences indicated.</p>
 <tr><td><strong>Public exchange-rate services</strong></td><td>Only when preparing or editing an expense or an income in another currency, if you have allowed the lookup and a rate is needed. It can happen even if you later cancel the form, and at any age</td><td>The date and the currency codes; as with any connection, your IP address</td><td>Section 8</td></tr>
 <tr><td><strong>The service hosting these pages</strong></td><td>If you open the policy, the terms or support from the app, at any age</td><td>What any website sees: your IP and technical browser details. The pages are hosted on GitHub Pages (GitHub, Inc.), which logs and stores the IP address of visitors for security purposes, according to its documentation, without stating how long. GitHub bases international transfers on standard contractual clauses and on the EU-US Data Privacy Framework</td><td>Sections 12 and 14</td></tr>
 <tr><td><strong>Your email app</strong></td><td>Only if you tap "Report this ad"</td><td>Parigo opens an email to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with a ready-made subject. <strong>It adds no data about you or your device</strong>: only what you write and what your email service sends goes</td><td>Section 5</td></tr>
-<tr><td><strong>The channel you choose for sharing</strong></td><td>Only when you send an invitation or a group file</td><td>What you send</td><td>Section 10</td></tr>
+<tr><td><strong>The channel you choose for sharing</strong></td><td>When you send an invitation, a group file, a summary or a payment request</td><td>What you send</td><td>Section 10</td></tr>
 </tbody>
 </table></div>
 <h2 id="5-ads-and-consent">5. Ads and consent</h2>
@@ -129,8 +129,8 @@ differences indicated.</p>
 banner labelled "Advertising" in a fixed area at the foot of the screen, between the content and the menu bar, on
 Home, Groups, Recurring and Settings and on the reading screens (for example accounts, transactions, analysis,
 planning and the detail of a group, an expense or a recurring item). Under-16s see the banner in the same places as
-everyone else. Parigo only requests ads when Google's SDK indicates that it may (at 16 or over, after you have made
-your choice in the consent form, or where the form is not required). It never appears on the Import tab or when you
+everyone else. Parigo only requests ads when Google's SDK indicates that it may. Under 16, no choice is requested.
+From age 16, Parigo waits for your choice where the form is required. It never appears on the Import tab or when you
 import a file, nor on forms (recording an expense or a payment, creating a recurring item or a group, etc.), nor on
 payments between people, when sharing, in private backups or on the passphrase unlock screen, nor while you make or
 restore the "No ads" purchase. Parigo only requests banners, not full-screen ads. Parigo starts at most twenty ad
@@ -192,8 +192,7 @@ request (device type, app and system version, language) are still processed to d
 for technical purposes such as security and the detection of fraud and abuse, which may include the on-device storage
 described in "Limited ads and storage on your device". The legal basis for that case is in section 14. Removing the
 ads is what the "No ads" purchase does (section 6). If you are 16 or over, you can change your choice at any time in
-Settings → "Remove ads" → "Ad privacy options" (shown when Google's form requires it) and in "About this ad". If you change your year of birth between under 16 and 16 or
-over, Parigo deletes the Google consent choice it had stored; when you return to 16 or over, you are asked again.</li>
+Settings → "Remove ads" → "Ad privacy options" (shown when Google's form requires it) and in "About this ad". If your age range changes, Parigo checks with Google again using the appropriate restrictions when ads are eligible. In 1.1.1, when you cross the age threshold of 16 in either direction, Parigo tries to clear the choice stored by Google. In 1.2.0, Google may retain an earlier choice. People under 16 do not see the form.</li>
 <li><strong>About this ad.</strong> Next to each ad there is a button that explains why you see it and lets you, if you are 16 or over,
 change your choice, and at any age report it or go to "Remove ads" (the purchase, section 6). Reporting opens your
 email app (section 4).</li>
@@ -232,7 +231,7 @@ United States (Amazon Web Services). The legal bases are in section 14 and the r
 identifier, and not to your name or email. RevenueCat also gives us aggregated analytics on purchases
 (for example, how many "No ads" purchases have been made). The purpose is the operation of the
 purchase and analysis of how it is doing.</li>
-<li><strong>No account is needed.</strong> The purchase is recovered with "Restore purchases" using your Apple account.</li>
+<li><strong>No account is needed.</strong> The purchase is recovered with "Restore purchase" using your Apple account.</li>
 <li><strong>No renewal.</strong> It is a one-time payment: there are no renewals and nothing to cancel. Deleting the app does not void
 the purchase, which stays tied to your Apple account. Apple's policy: <a href="https://www.apple.com/legal/privacy/">https://www.apple.com/legal/privacy/</a></li>
 </ul>
@@ -291,6 +290,7 @@ passphrase. You can choose to export it unencrypted, with a warning: in that cas
 <li><strong>Exporting transactions (CSV or PDF):</strong> you can generate a CSV of your personal transactions, with filters, or a PDF
 report for a period. They are generated on your device and are not sent to any service: you save or share the file
 yourself with the system share sheet. It is not encrypted or protected by the passphrase.</li>
+<li><strong>Group summaries in 1.2.0.</strong> You can share a summary or payment request as text, a PNG image or a PDF. You can also export the full summary as a CSV with details of the group’s current expenses and payments. These formats are not encrypted or protected by your passphrase.</li>
 <li>What you do with the file (keep it in a cloud service, send it by email or messaging) is subject to the terms of the
 service you choose. Parigo cannot delete or recover those files.</li>
 <li>Protection does not replace your device lock and does not protect what you have already exported unencrypted (CSV
@@ -313,18 +313,23 @@ the files are encrypted, the invitation is not.</li>
 <li><strong>Removing someone</strong> changes the key for future changes, but does not delete what that person already has on their phone.</li>
 <li>If you enter other people's names in a group, make sure they agree.</li>
 </ul>
+<p><strong>Group covers and summaries in version 1.2.0</strong></p>
+<p>When you choose a group cover, Parigo receives the image you select through the system picker. It stores a smaller copy on your device. Passphrase protection (section 9) does not cover this thumbnail. Parigo does not send the photo to group members or include it in private backups or exports. When you remove or replace it or remove the group, Parigo tries to delete the local copy. If deletion fails or the app cannot verify it, the copy may remain on the device. The original stays where you kept it.</p>
+<p>Your Home layout, favourite groups and the period selected for each group are preferences on this device. They are not sent to other members.</p>
+<p>Recipients can read and forward a summary or payment request in any of the formats in section 9. Check the names and amounts before sending. Encryption for changes exchanged between devices does not apply to this content when you share it with other apps.</p>
 <h2 id="11-what-parigo-does-not-do">11. What Parigo does not do</h2>
 <p>No user accounts. No server of our own where your data is kept. No usage analytics or crash reports of our own sent to
 anyone. No tracking permission. No sale of your data. No requests for personalised ads. No requests for access to the
-device's location, contacts, photos, microphone or camera. Apart from what is described in section 4, Parigo makes no
+device's location, contacts, microphone or camera. Parigo does not request permission to access your photos. The system photo picker provides only the image you select. Apart from what is described in section 4, Parigo makes no
 other connections on its own.</p>
-<p>On iOS, Parigo does not ask for permission for the camera, microphone, contacts, photos, location or tracking. The only
+<p>On iOS, Parigo does not ask for permission for the camera, microphone, contacts, location or tracking, or for full access to your photo library. The only
 permission it may ask for is notifications, and only when you turn on reminders (section 3). To pick a
 file and to send one, it uses the operating system's own file picker and share menu: it only accesses the file you
 choose. When you tap "Paste", Parigo reads the clipboard text to put it in the field; iOS may notify you or ask for
 confirmation when it does. To remove a copy made by the app, Parigo may read the clipboard again only to check
 whether it is still the same text and clear it: after one minute, when the app next starts, and when leaving some
-flows or locking your data. Starting with version 1.1.1, Parigo makes at most three checks per copy. The count is stored on the device and does not reset when the app restarts. If it cannot check the content within that limit, it stops tracking that copy and does
+flows or locking your data. It makes at most three checks per copy. The counter is stored on the device and does not
+reset when the app restarts. If it cannot check the content within that limit, it stops tracking that copy and does
 not read the clipboard again to remove it. The text may remain on the clipboard: you can copy something else to
 replace it. After pasting text, it may also check whether it is unchanged to remove it. What Parigo reads from the
 clipboard does not leave the device.</p>
@@ -342,11 +347,11 @@ not expire. Afterwards, for the period needed to meet legal obligations and hand
 tax documentation of sales, which comes from Apple, for up to 6 years.</li>
 <li><strong>If you ask for deletion:</strong> you can write to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> to exercise your rights over this data. We will answer
 your request within one month. Where erasure applies, we will carry it out without undue delay. So that we can find
-your record in RevenueCat, include your <strong>support code</strong> in the email: it is in Settings → About, with a button to
+your record in RevenueCat, include your <strong>support code</strong> in the email: it is in Settings → Version and legal texts, with a button to
 copy it. It is RevenueCat's random identifier; it does not carry your name or your email.</li>
 <li><strong>What you should know.</strong> Deleting the app does not delete the record RevenueCat holds about you. Deleting the record
 does not void your purchase on Apple either, which stays tied to your Apple account (section 6); you may have to use
-"Restore purchases" for Parigo to recognise it again. And if you keep using Parigo after the deletion, the SDK
+"Restore purchase" for Parigo to recognise it again. And if you keep using Parigo after the deletion, the SDK
 creates a new anonymous record when it checks your purchase, as RevenueCat warns; if you do not want one to be
 created, uninstall Parigo.</li>
 </ul>
@@ -390,8 +395,7 @@ non-personalised, with Google's treatment for adolescents and with G-rated conte
 Google receives an indication derived from your age (not the year).</li>
 <li><strong>18 or over:</strong> the same, but without the treatment for adolescents; in this version, always non-personalised and
 with G-rated content.</li>
-<li><strong>If you change the year</strong> between under 16 and 16 or over, Parigo deletes the Google consent choice it had stored,
-and when you return to 16 or over you are asked again.</li>
+<li><strong>If you change the year</strong> and your age range changes, Parigo checks with Google again using the appropriate restrictions when ads are eligible. In 1.1.1, when you cross the age threshold of 16 in either direction, Parigo tries to clear the choice stored by Google. In 1.2.0, Google may retain an earlier choice. People under 16 do not see the form.</li>
 </ul>
 <p><strong>In plain words, if you are under 16:</strong> you will see an advertising banner that is more restricted than the one adults
 see: it is not personalised or based on your behaviour, it is rated G, and you are not asked for any consent. Even so,
@@ -405,7 +409,7 @@ on the consent of anyone under 16:</strong> at those ages no consent is asked fo
 (section 14). Consent only comes into play from 16, with Google's form. The technical data processed by the purchase and
 advertising services is the data in section 4.</p>
 <p>If you are a parent or guardian and believe a child has used Parigo without your permission, write to
-<a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with their support code (Settings → About): we will delete their RevenueCat record without undue
+<a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with their support code (Settings → Version and legal texts): we will delete their RevenueCat record without undue
 delay. What they enter in the app is only on their device and is deleted by deleting the app. The "No ads" purchase is
 offered at any age once the age question has been answered. In the App Store, purchases on a minor's account are
 controlled by the Apple account (Family Sharing, "Ask to Buy"), and the terms of use require the authorisation of
