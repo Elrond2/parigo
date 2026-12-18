@@ -24,7 +24,7 @@ body .cabecera [hreflang] { padding:.35rem .85rem; border:1px solid var(--borde)
 .pag-home .boton, body .texto .boton { background:#5930bc; color:white; padding:.9rem 1.5rem; }
 .pag-home .boton:hover, body .texto .boton:hover { background:#452298; }
 .instalar { margin-top:1.9rem; }
-.instalar a::after, .escenas a::after { content:" ↗"; font-weight:500; margin-left:.45em; }
+.escenas a::after { content:" ↗"; font-weight:500; margin-left:.45em; }
 .postal { display:grid; position:relative; isolation:isolate; place-items:center; min-height:clamp(30rem,43vw,35rem); padding:3rem 1rem; }
 .postal .costa { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; border-radius:2rem; z-index:-1; }
 .postal .ejemplo {
@@ -115,4 +115,29 @@ body :focus-visible { outline:3px solid var(--enlace); outline-offset:4px; }
 @media (prefers-color-scheme:dark) {
  .pag-home .boton, body .texto .boton { background:#7542df; }
  .postal .ejemplo { --suave:#62586c; }
+}
+
+
+/* Insignias oficiales sin alterar. Reservar un cuarto de su altura alrededor. */
+.instalar, .acciones:has(.tienda) { display:flex; flex-wrap:wrap; gap:1rem; align-items:center; }
+.instalar { scroll-margin-block:6rem; }
+.tienda { display:inline-flex; vertical-align:middle; }
+.tienda img { display:block; height:auto; }
+.tienda.play { margin:-.75rem 0; }
+body .estado-android {
+ display:inline-flex; align-items:center; justify-content:center; gap:.65rem; min-width:10.5rem;
+ min-height:56px; padding:.35rem .7rem; border:1px solid var(--borde); border-radius:12px;
+ text-decoration:none; text-align:left; color:var(--suave); font-size:.84rem; line-height:1.22;
+}
+.estado-android strong { display:block; color:var(--texto); font-size:1.12rem; }
+body .estado-android:hover { border-color:currentColor; }
+.mensaje .letra { margin-top:1rem; }
+@media(max-width:51rem) {
+ .instalar { justify-content:center; }
+ .instalar:has(.estado-android) { gap:.8rem; }
+ .instalar:has(.estado-android) .apple img { width:144px; }
+ .instalar .estado-android { min-height:48px; min-width:0; gap:.35rem; padding:.28rem .55rem; }
+ .instalar .estado-android img { width:27px; height:auto; }
+ .instalar .estado-android strong { font-size:1rem; }
+ .instalar .estado-android span { font-size:.78rem; }
 }
