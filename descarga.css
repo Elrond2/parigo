@@ -19,3 +19,30 @@
   .acciones .boton { width: 100%; }
   .hero { padding-block: 1.5rem; }
 }
+
+.pag-home .ejemplo { padding: 1.15rem; }
+.ejemplo .resultado { margin: .65rem 0; font-weight: 700; white-space: pre-line; }
+.ejemplo button, .ejemplo input {
+  font: inherit; color: inherit; background: var(--fondo);
+  border: 1px solid currentColor; border-radius: .6rem;
+  padding: .35rem .5rem; min-height: 44px; min-width: 0;
+}
+.ejemplo button { cursor: pointer; font-weight: 600; color: var(--enlace); }
+.ejemplo button:disabled { opacity: .6; cursor: default; }
+.ejemplo .fila { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) 44px; gap: .4rem; margin-bottom: .4rem; }
+.ejemplo .fila button { width: 44px; }
+.ejemplo .nota { font-size: .9rem; margin: .6rem 0; }
+.ejemplo .calcular { background: var(--ambar); color: #1B1030; }
+.ejemplo .controles { display: flex; flex-wrap: wrap; gap: .5rem; }
+@media (max-width: 51rem) {
+  .pag-home .cabecera nav a:not([hreflang]) { display: none; }
+  .pag-home .hero { padding-block: 1rem 1.4rem; }
+  .pag-home .hero .reparto { gap: 1rem; }
+  .pag-home .reparto .lede { font-size: 1.05rem; }
+  .pag-home .acciones { margin-block: .8rem; gap: .25rem; }
+  .pag-home .acciones .boton + .boton { border: 0; text-decoration: underline; padding: .5rem; }
+  .pag-home .ejemplo dl { margin: .45rem 0; }
+  .pag-home .ejemplo dl div { padding-block: .1rem; }
+  .pag-home .ejemplo p { margin-bottom: .45rem; }
+  .pag-home .ejemplo h2 { margin-bottom: .4rem; }
+}
