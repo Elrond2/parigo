@@ -1,0 +1,21 @@
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin-block: 1.4rem; }
+.acciones .boton { text-align: center; }
+.acciones .boton + .boton { color: inherit; background: transparent; border: 2px solid currentColor; }
+.acciones .boton + .boton:hover { text-decoration: underline; }
+.hero .reparto { align-items: center; gap: 2rem; }
+.reparto > * { min-width: 0; overflow-wrap: anywhere; }
+.reparto .lede { margin-top: 1rem; font-size: 1.17rem; }
+.hero .reparto > div > a { color: #fff; }
+.reparto .proximamente { margin-bottom: .75rem; }
+.ejemplo { background: var(--fondo); color: var(--texto); border-radius: var(--radio); padding: 1.5rem; width: 100%; }
+.ejemplo h2 { margin-top: 0; }
+.ejemplo dl div { display: flex; justify-content: space-between; padding-block: .4rem; border-bottom: 1px solid var(--borde); }
+.ejemplo dd { font-weight: 700; font-variant-numeric: tabular-nums; }
+.ejemplo strong { font-size: 1.2rem; }
+@media (min-width: 51rem) {
+  .hero .reparto { grid-template-columns: 1.4fr 1fr; }
+}
+@media (max-width: 36rem) {
+  .acciones .boton { width: 100%; }
+  .hero { padding-block: 1.5rem; }
+}
