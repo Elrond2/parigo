@@ -14,11 +14,12 @@
 <meta property="og:title" content="Parigo · Reparte gastos de viajes, pisos y cenas">
 <meta property="og:description" content="Apunta quién pagó y descubre cómo saldar las cuentas. Gratis para iPhone, sin crear cuenta en Parigo ni conectar el banco. Consulta la disponibilidad de Android.">
 <meta property="og:url" content="https://parigo.app/">
-<meta property="og:image" content="https://parigo.app/media/parigo-es.jpg">
-<meta property="og:image:alt" content="Parigo: saldo de la cuenta común y tu parte, con datos de ejemplo.">
+<meta property="og:image" content="https://parigo.app/media/social-costa.jpg">
+<meta property="og:image:alt" content="Un velero frente a la costa">
 <meta property="og:locale" content="es_ES">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="descarga.css">
+<link rel="stylesheet" href="portada.css">
 <script defer src="calculadora.js"></script>
 <script defer src="reparto.js"></script>
 <link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
@@ -31,69 +32,58 @@
 <header class="cabecera">
   <div class="envoltorio barra">
     <a class="marca" href="index.html"><img src="icon-512.png" width="32" height="32" alt=""><span>Parigo</span></a>
-    <nav aria-label="Principal"><a href="descargar/index.html">Descargar</a><a href="soporte/index.html">Soporte</a><a href="privacidad/index.html">Privacidad</a><a href="condiciones/index.html">Condiciones</a><a href="en/index.html" lang="en" hreflang="en">English</a></nav>
+    <nav aria-label="Principal"><a href="#reparto">Calculadora</a><a href="#guias">Guías</a><a href="#ayuda">Preguntas</a><a href="en/index.html" lang="en" hreflang="en">English</a></nav>
   </div>
 </header>
 <main id="contenido">
-<section class="hero">
-  <div class="envoltorio reparto">
-    <div>
-      <h1>¿Quién debe a quién después del viaje?</h1>
-      <p class="lede">Reparte los gastos del grupo. Basta con que una persona use Parigo.</p>
-      <div class="acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Descargar en el App Store</a> <a class="boton" href="android/index.html">Android en preparación</a></div>
-      <p class="proximamente">Gratis para iPhone. Puede mostrar anuncios. Sin registro en Parigo ni conexión al banco.</p>
-      <a href="descargar/index.html#invitacion">Ya tengo una invitación</a>
-    </div>
+<section class="envoltorio apertura">
+  <div class="mensaje">
+    <h1>Gastos de grupo, <em>cuentas claras.</em></h1>
+    <p>Apunta lo que ha pagado cada uno y descubre quién debe a quién. Basta con que una persona tenga Parigo.</p>
+    <div class="instalar"><a class="boton" href="https://apps.apple.com/app/id6836279911">Descargar en el App Store</a></div>
+    <p class="letra">Gratis para iPhone · Sin registro · Con anuncios</p>
+    <a href="descargar/index.html#invitacion">Ya tengo una invitación</a>
+  </div>
+  <div class="postal" id="reparto">
+    <img class="costa" src="media/costa.webp" width="1120" height="1120" alt="" fetchpriority="high">
     <aside class="ejemplo">
-      <h2>Un viaje entre tres</h2>
-      <p>Ana pagó la casa. Teo, la gasolina. Sol aún no ha pagado.</p>
-      <dl><div><dt>Ana</dt><dd>120 €</dd></div><div><dt>Teo</dt><dd>60 €</dd></div><div><dt>Sol</dt><dd>0 €</dd></div></dl>
+      <h2>Escapada a la costa</h2>
+      <p>3 amigos · 180 € en total</p>
+      <dl>
+        <div><dt>Ana <small>Alojamiento</small></dt><dd>120 €</dd></div>
+        <div><dt>Teo <small>Gasolina</small></dt><dd>60 €</dd></div>
+        <div><dt>Sol</dt><dd>0 €</dd></div>
+      </dl>
       <p class="resultado"><strong>Sol le pasa 60 € a Ana</strong></p>
       <a href="gastos-viaje/index.html">Ver el reparto paso a paso</a>
     </aside>
   </div>
 </section>
-
-<section class="seccion demo" aria-labelledby="cuenta-comun"><div class="envoltorio"><h2 id="cuenta-comun">El saldo del piso y tu parte, por separado</h2><p>En una cuenta común, el saldo es el dinero de todos. Tu parte refleja lo que te corresponde según el acuerdo del grupo; no siempre puedes retirarla al momento.</p><figure><img src="media/cuenta-comun-es.webp" width="720" height="533" alt="Cuenta común: saldo de la cuenta de 510,00 € y tu parte de 320,00 €, con la explicación de cada cifra." decoding="async"><figcaption>Cuenta común · Datos de ejemplo</figcaption></figure></div></section>
-
-<section class="seccion" aria-labelledby="que-hace">
-  <div class="envoltorio">
-    <h2 id="que-hace">Qué hace Parigo</h2>
-    <p><a href="gastos-piso/index.html">Repartir los gastos del piso</a> · <a href="dividir-cuenta/index.html">Dividir una cena con reserva</a></p>
-    <div class="rejilla">
-      <article class="tarjeta">
-        <h3>Tu dinero de un vistazo</h3>
-        <p>Saldo total de tus cuentas y su evolución en los últimos meses, y el gasto del mes por categorías con la lista exacta debajo. Cada divisa va por separado: nunca se suman euros con dólares.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Presupuestos y objetivos</h3>
-        <p>Fija un presupuesto mensual, total o por categoría, y mira cuánto llevas y cuánto te queda. Anota las aportaciones a un objetivo de ahorro con su importe y su fecha.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Análisis</h3>
-        <p>Barras mensuales con la media de los meses cerrados, ingresos frente a gastos y reparto por categorías. Toca una barra o una categoría y ves los movimientos que hay detrás.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Extractos, sin conectar tu banco</h3>
-        <p>Descarga el extracto desde la web o la app de tu banco e impórtalo como fichero (CSV, Excel o HTML). Se lee en tu dispositivo, revisas cada movimiento antes de guardarlo y ves los posibles duplicados. Parigo no se conecta a bancos.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Gastos en grupo</h3>
-        <p>Apunta lo que paga cada persona en un piso, un viaje o una pareja, con reparto igual o desigual. Ves el saldo de cada una y «quién debe a quién». Incluye gastos fijos, como el alquiler, y cuenta común.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Compartir, a mano y cifrado</h3>
-        <p>Invita a cada persona con un enlace y un archivo de bienvenida. Después, envía y recibe los cambios en archivos cifrados por el canal que prefieras. No hay sincronización automática de los cambios del grupo: cada persona envía y recibe sus cambios a mano. Para compartir hay que activar antes la protección con frase.</p>
-      </article>
-    </div>
+<section class="envoltorio casos" id="guias">
+  <h2>¿Qué vais a compartir?</h2>
+  <div class="escenas">
+    <article><img src="media/costa.webp" alt="" loading="lazy"><h3><a href="gastos-viaje/index.html">Un viaje</a></h3><p>La casa, la gasolina y el amigo que volvió en tren.</p></article>
+    <article><img src="media/piso.webp" alt="" loading="lazy"><h3><a href="gastos-piso/index.html">El piso</a></h3><p>Hay 510 € en la cuenta común. ¿Qué parte es tuya?</p></article>
+    <article><img src="media/cena.webp" alt="" loading="lazy"><h3><a href="dividir-cuenta/index.html">Una cena</a></h3><p>La reserva ya está pagada. Así se descuenta de la cena.</p></article>
   </div>
 </section>
-
-
-
-<section class="seccion" aria-labelledby="privacidad">
-  <div class="envoltorio">
-    <h2 id="privacidad">Tus registros financieros, en tu dispositivo</h2>
+<section class="envoltorio producto" id="que-hace">
+  <figure><img src="media/grupo-es.webp" width="660" height="1434" loading="lazy" alt="Parigo propone que Irene pague 11,20 € a Marcos y 7,60 € a Lucía."><figcaption>Parigo en iPhone · Datos de ejemplo</figcaption></figure>
+  <div><h2>De los gastos al último pago</h2>
+    <ol>
+      <li><h3>Apunta quién pagó</h3>Crea un grupo y añade cada gasto, desde el alquiler hasta la compra del domingo.</li>
+      <li><h3>Elige cómo repartirlo</h3>A partes iguales o con importes distintos. Si alguien no participó, déjalo fuera de ese gasto.</li>
+      <li><h3>Comprueba los saldos</h3>Parigo propone quién paga a quién. El dinero lo enviáis vosotros y después anotáis el pago.</li>
+    </ol>
+    <a class="boton" href="https://apps.apple.com/app/id6836279911">Descargar en el App Store</a>
+  </div>
+</section>
+<section class="seccion demo" aria-labelledby="cuenta-comun"><div class="envoltorio"><h2 id="cuenta-comun">El saldo del piso y tu parte, por separado</h2><p>En una cuenta común, el saldo es el dinero de todos. Tu parte refleja lo que te corresponde según el acuerdo del grupo; no siempre puedes retirarla al momento.</p><figure><img src="media/cuenta-comun-es.webp" width="720" height="533" alt="Cuenta común: saldo de la cuenta de 510,00 € y tu parte de 320,00 €, con la explicación de cada cifra." decoding="async"><figcaption>Cuenta común · Datos de ejemplo</figcaption></figure></div></section>
+<section class="envoltorio dudas" id="ayuda">
+  <h2>Antes de empezar</h2>
+  <details><summary>¿Necesita la app todo el grupo?</summary><p>No. Puedes llevar tú las cuentas y pasar el resumen. Para colaborar, activa la protección con frase y envía la invitación y el archivo de bienvenida. Los cambios se intercambian a mano en archivos cifrados. No hay sincronización automática.</p></details>
+  <details><summary>¿Puedo llevar mis cuentas personales?</summary><p>Sí. Puedes importar extractos CSV, Excel o HTML, revisar cada movimiento, fijar presupuestos y seguir objetivos de ahorro. Los saldos se muestran por divisa. Parigo no se conecta a tu banco.</p></details>
+  <details id="privacidad"><summary>Tus registros financieros, en tu dispositivo</summary><div>
     <div class="tarjeta">
       <ul>
         <li>Tus cuentas, movimientos y grupos se guardan en tu dispositivo. Tú eliges si exportas archivos o compartes cambios de un grupo.</li>
@@ -105,11 +95,9 @@
       <p>Los servicios de publicidad, compras y consulta de tipos de cambio se explican en la <a href="privacidad/index.html">política de privacidad</a>.</p>
     </div>
   </div>
-</section>
+</details>
 
-<section class="seccion" aria-labelledby="precio">
-  <div class="envoltorio">
-    <h2 id="precio">Precio en iPhone</h2>
+<details id="precio"><summary>Precio en iPhone</summary><div>
     <div class="rejilla">
       <article class="tarjeta">
         <h3>Gratis</h3>
@@ -124,16 +112,15 @@
     </div>
     <p class="aviso">Parigo no mueve dinero, no se conecta a bancos y no da asesoramiento financiero. Los importes son los que tú apuntas o importas. Disponible en español y en inglés.</p>
   </div>
-</section>
+</details>
 
-<section class="seccion" aria-labelledby="ayuda">
-  <div class="envoltorio">
-    <h2 id="ayuda">¿Dudas?</h2>
-    <p>Consulta las <a href="soporte/index.html">preguntas frecuentes</a> o escribe a <a href="mailto:soporte@parigo.app">soporte@parigo.app</a>.</p>
-  </div>
-</section>
 
-<div class="envoltorio acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Descargar en el App Store</a> <a class="boton" href="android/index.html">Android en preparación</a></div>
+  <p><a href="soporte/index.html">Más preguntas frecuentes</a> · <a href="mailto:soporte@parigo.app">soporte@parigo.app</a></p>
+</section>
+<section class="envoltorio cierre">
+  <h2>¿Hacemos cuentas?</h2>
+  <div class="acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Descargar en el App Store</a> <a class="boton" href="android/index.html">Android en preparación</a></div>
+</section>
 
 </main>
 <footer class="pie">

@@ -14,11 +14,12 @@
 <meta property="og:title" content="Parigo · Split expenses on trips, at home and over dinner">
 <meta property="og:description" content="Track who paid and see how to settle up. Free for iPhone, with no Parigo account or bank connection needed. Check Android availability.">
 <meta property="og:url" content="https://parigo.app/en/">
-<meta property="og:image" content="https://parigo.app/media/parigo-en.jpg">
-<meta property="og:image:alt" content="Parigo: joint account balance and your share, with example data.">
+<meta property="og:image" content="https://parigo.app/media/social-costa.jpg">
+<meta property="og:image:alt" content="A sailboat off the coast">
 <meta property="og:locale" content="en_GB">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="../descarga.css">
+<link rel="stylesheet" href="../portada.css">
 <script defer src="../calculadora.js"></script>
 <script defer src="../reparto.js"></script>
 <link rel="icon" type="image/png" sizes="48x48" href="../favicon.png">
@@ -31,69 +32,58 @@
 <header class="cabecera">
   <div class="envoltorio barra">
     <a class="marca" href="../en/index.html"><img src="../icon-512.png" width="32" height="32" alt=""><span>Parigo</span></a>
-    <nav aria-label="Main"><a href="../en/download/index.html">Download</a><a href="../en/support/index.html">Support</a><a href="../en/privacy/index.html">Privacy</a><a href="../en/terms/index.html">Terms</a><a href="../index.html" lang="es" hreflang="es">Español</a></nav>
+    <nav aria-label="Main"><a href="#reparto">Calculator</a><a href="#guias">Guides</a><a href="#ayuda">FAQ</a><a href="../index.html" lang="es" hreflang="es">Español</a></nav>
   </div>
 </header>
 <main id="contenido">
-<section class="hero">
-  <div class="envoltorio reparto">
-    <div>
-      <h1>Who owes what after the trip?</h1>
-      <p class="lede">Split group expenses. Only one person needs Parigo.</p>
-      <div class="acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Download on the App Store</a> <a class="boton" href="../en/android/index.html">Android in development</a></div>
-      <p class="proximamente">Free for iPhone. May show ads. No Parigo account or bank connection needed.</p>
-      <a href="../en/download/index.html#invitation">I have an invitation</a>
-    </div>
+<section class="envoltorio apertura">
+  <div class="mensaje">
+    <h1>Shared expenses, <em>sorted.</em></h1>
+    <p>Enter what everyone paid and see who owes whom. Only one person needs Parigo.</p>
+    <div class="instalar"><a class="boton" href="https://apps.apple.com/app/id6836279911">Download on the App Store</a></div>
+    <p class="letra">Free for iPhone · No sign-up · With ads</p>
+    <a href="../en/download/index.html#invitation">I have an invitation</a>
+  </div>
+  <div class="postal" id="reparto">
+    <img class="costa" src="../media/costa.webp" width="1120" height="1120" alt="" fetchpriority="high">
     <aside class="ejemplo">
-      <h2>A trip for three</h2>
-      <p>Ana paid for the house. Teo paid for fuel. Sol hasn’t paid yet.</p>
-      <dl><div><dt>Ana</dt><dd>€120</dd></div><div><dt>Teo</dt><dd>€60</dd></div><div><dt>Sol</dt><dd>€0</dd></div></dl>
+      <h2>Weekend by the sea</h2>
+      <p>3 friends · €180 total</p>
+      <dl>
+        <div><dt>Ana <small>Stay</small></dt><dd>€120</dd></div>
+        <div><dt>Teo <small>Fuel</small></dt><dd>€60</dd></div>
+        <div><dt>Sol</dt><dd>€0</dd></div>
+      </dl>
       <p class="resultado"><strong>Sol pays Ana €60</strong></p>
-      <a href="../en/travel-expenses/index.html">See how the split works</a>
+      <a href="../en/travel-expenses/index.html">See how it works</a>
     </aside>
   </div>
 </section>
-
-<section class="seccion demo" aria-labelledby="cuenta-comun"><div class="envoltorio"><h2 id="cuenta-comun">Your flat’s balance and your share, separately</h2><p>In a joint account, the balance is everyone’s money. Your share reflects what you are entitled to under your agreement; you cannot always withdraw it straight away.</p><figure><img src="../media/cuenta-comun-en.webp" width="720" height="568" alt="Joint account: account balance of €510.00 and your share of €320.00, with an explanation of each figure." decoding="async"><figcaption>Joint account · Example data</figcaption></figure></div></section>
-
-<section class="seccion" aria-labelledby="que-hace">
-  <div class="envoltorio">
-    <h2 id="que-hace">What Parigo does</h2>
-    <p><a href="../en/flat-expenses/index.html">Split household expenses</a> · <a href="../en/split-dinner-bill/index.html">Split dinner with a deposit</a></p>
-    <div class="rejilla">
-      <article class="tarjeta">
-        <h3>Your money at a glance</h3>
-        <p>Total balance across your accounts and how it has changed over recent months, plus this month's spending by category with the exact list below. Each currency is kept on its own: euros are never added to dollars.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Budgets and goals</h3>
-        <p>Set a monthly budget, overall or by category, and see how much you have used and how much is left. Record contributions to a savings goal with an amount and a date.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Analysis</h3>
-        <p>Monthly bars with the average of closed months, income versus spending and a breakdown by category. Tap a bar or a category to see the transactions behind it.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Statements, without a bank connection</h3>
-        <p>Download the statement from your bank's website or app and import it as a file (CSV, Excel or HTML). It is read on your device, you review every transaction before saving it and you can see possible duplicates. Parigo does not connect to banks.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Group expenses</h3>
-        <p>Note what each person pays in a flat, on a trip or as a couple, with an equal or unequal split. See each person's balance and "who owes whom". Includes recurring costs, such as rent, and a joint account.</p>
-      </article>
-      <article class="tarjeta">
-        <h3>Sharing, by hand and encrypted</h3>
-        <p>Invite each person with a link and a welcome file. Then send changes in encrypted files through the channel you prefer. Group changes are not synced automatically: each person sends and receives their changes by hand. To share, you first need to turn on passphrase protection.</p>
-      </article>
-    </div>
+<section class="envoltorio casos" id="guias">
+  <h2>What are you splitting?</h2>
+  <div class="escenas">
+    <article><img src="../media/costa.webp" alt="" loading="lazy"><h3><a href="../en/travel-expenses/index.html">A trip</a></h3><p>The rental, the petrol and the friend who took the train home.</p></article>
+    <article><img src="../media/piso.webp" alt="" loading="lazy"><h3><a href="../en/flat-expenses/index.html">A shared flat</a></h3><p>There’s €510 in the joint account. How much is yours?</p></article>
+    <article><img src="../media/cena.webp" alt="" loading="lazy"><h3><a href="../en/split-dinner-bill/index.html">Dinner out</a></h3><p>Someone paid a deposit. Count it just once.</p></article>
   </div>
 </section>
-
-
-
-<section class="seccion" aria-labelledby="privacidad">
-  <div class="envoltorio">
-    <h2 id="privacidad">Your financial records, on your device</h2>
+<section class="envoltorio producto" id="que-hace">
+  <figure><img src="../media/grupo-en.webp" width="660" height="1434" loading="lazy" alt="Parigo suggests Irene pays Marcos €11.20 and Lucía €7.60."><figcaption>Parigo on iPhone · Sample data</figcaption></figure>
+  <div><h2>From the first expense to the last payment</h2>
+    <ol>
+      <li><h3>Record who paid</h3>Create a group and add each expense, from the rent to the weekly shop.</li>
+      <li><h3>Choose how to split it</h3>Split equally or enter different amounts. Leave out anyone who didn’t take part.</li>
+      <li><h3>Check the balances</h3>Parigo suggests who pays whom. Send the money yourselves, then record the payment.</li>
+    </ol>
+    <a class="boton" href="https://apps.apple.com/app/id6836279911">Download on the App Store</a>
+  </div>
+</section>
+<section class="seccion demo" aria-labelledby="cuenta-comun"><div class="envoltorio"><h2 id="cuenta-comun">Your flat’s balance and your share, separately</h2><p>In a joint account, the balance is everyone’s money. Your share reflects what you are entitled to under your agreement; you cannot always withdraw it straight away.</p><figure><img src="../media/cuenta-comun-en.webp" width="720" height="568" alt="Joint account: account balance of €510.00 and your share of €320.00, with an explanation of each figure." decoding="async"><figcaption>Joint account · Example data</figcaption></figure></div></section>
+<section class="envoltorio dudas" id="ayuda">
+  <h2>Before you start</h2>
+  <details><summary>Does everyone need the app?</summary><p>No. You can keep track and share a summary. To collaborate, turn on passphrase protection and send the invitation and welcome file. Exchange updates manually in encrypted files. There is no automatic sync.</p></details>
+  <details><summary>Can I track personal expenses too?</summary><p>Yes. Import CSV, Excel or HTML statements, review transactions, set budgets and track savings goals. Balances are shown by currency. Parigo doesn’t connect to your bank.</p></details>
+  <details id="privacidad"><summary>Your financial records, on your device</summary><div>
     <div class="tarjeta">
       <ul>
         <li>Your accounts, transactions and groups are stored on your device. You choose whether to export files or share changes to a group.</li>
@@ -105,11 +95,9 @@
       <p>Advertising, purchase and exchange-rate lookup services are explained in the <a href="../en/privacy/index.html">privacy policy</a>.</p>
     </div>
   </div>
-</section>
+</details>
 
-<section class="seccion" aria-labelledby="precio">
-  <div class="envoltorio">
-    <h2 id="precio">Price</h2>
+<details id="precio"><summary>Price</summary><div>
     <div class="rejilla">
       <article class="tarjeta">
         <h3>Free</h3>
@@ -124,16 +112,15 @@
     </div>
     <p class="aviso">Parigo does not move money, does not connect to banks and does not give financial advice. The amounts are the ones you note down or import. Available in Spanish and English.</p>
   </div>
-</section>
+</details>
 
-<section class="seccion" aria-labelledby="ayuda">
-  <div class="envoltorio">
-    <h2 id="ayuda">Questions?</h2>
-    <p>Read the <a href="../en/support/index.html">frequently asked questions</a> or write to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a>.</p>
-  </div>
-</section>
 
-<div class="envoltorio acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Download on the App Store</a> <a class="boton" href="../en/android/index.html">Android in development</a></div>
+  <p><a href="../en/support/index.html">More questions</a> · <a href="mailto:soporte@parigo.app">soporte@parigo.app</a></p>
+</section>
+<section class="envoltorio cierre">
+  <h2>Ready to split?</h2>
+  <div class="acciones"><a class="boton" href="https://apps.apple.com/app/id6836279911">Download on the App Store</a> <a class="boton" href="../en/android/index.html">Android in development</a></div>
+</section>
 
 </main>
 <footer class="pie">
