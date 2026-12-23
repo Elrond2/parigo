@@ -34,8 +34,8 @@
 <main id="contenido">
 <div class="envoltorio texto">
 <h1 id="parigo-privacy-policy">Parigo privacy policy</h1>
-<p>Last updated: 17 December 2026</p>
-<p>This policy applies to Parigo 1.1.1 and 1.2.0 on iOS (iPhone).</p>
+<p>Last updated: 23 December 2026</p>
+<p>This policy applies to Parigo 1.1.1, 1.2.0 and 1.3.0 on iOS (iPhone).</p>
 <h2 id="1-in-short">1. In short</h2>
 <ul>
 <li>Parigo is a notebook: a list of expenses and accounts that you enter yourself. <strong>It does not manage your money, does not
@@ -117,7 +117,7 @@ differences indicated.</p>
 <tr><td><strong>Google</strong> (ads, AdMob)</td><td>Once the age has been answered, at any age, if you have not bought "No ads" and the ad area is in view (at the foot of Home, Groups, Recurring, Settings and the reading screens), and only when Google's SDK indicates that ads may be requested (at 16 or over, after your choice in the form or where it is not required)</td><td>According to Google's documentation, the ads SDK may process: crash logs, performance data, device identifiers, data about the ads you see, approximate location inferred from the IP, and interactions with the app and ads, such as launches and taps. With the treatment for children (under 16) and with the one for adolescents (ages 16 and 17) Google turns off personalised ads and remarketing; it does not detail what other data it stops processing. <strong>With limited ads</strong> (under 16, or 16 or over if you decline the form) Google states that advertising identifiers and profiles are not used, but the SDK <strong>still receives the IP address and technical device data</strong> and may use storage on the device to detect invalid traffic</td><td>Section 5</td></tr>
 <tr><td><strong>RevenueCat</strong></td><td>Once the age has been answered, at any age. When Parigo opens and when you return to it, when prices load, and when you buy or restore. Also if you never buy</td><td>A random identifier, your purchase data (the receipt Apple provides and its dates), the device model and iOS version, the Parigo version, the language and, when available, the country of the app store and the device identifier for vendors on iOS (IDFV), the status of iOS's tracking permission (which Parigo does not ask for) and technical connection data, such as the IP address</td><td>Section 6</td></tr>
 <tr><td><strong>Apple</strong> (App Store)</td><td>When you buy or restore "No ads"</td><td>What Apple handles with your Apple account</td><td>Section 6</td></tr>
-<tr><td><strong>Public exchange-rate services</strong></td><td>Only when preparing or editing an expense or an income in another currency, if you have allowed the lookup and a rate is needed. It can happen even if you later cancel the form, and at any age</td><td>The date and the currency codes; as with any connection, your IP address</td><td>Section 8</td></tr>
+<tr><td><strong>Public exchange-rate services</strong></td><td>With permission, when adding or editing an expense or income that requires conversion, or looking up its reference currency equivalent for a new entry. At any age, even if you later cancel</td><td>IP address and technical data. Depending on the service, also the date and one or two currency codes. The ECB receives the bulletin request without the entry date or currencies</td><td>Section 8</td></tr>
 <tr><td><strong>The service hosting these pages</strong></td><td>If you open the policy, the terms or support from the app, at any age</td><td>What any website sees: your IP and technical browser details. The pages are hosted on GitHub Pages (GitHub, Inc.), which logs and stores the IP address of visitors for security purposes, according to its documentation, without stating how long. GitHub bases international transfers on standard contractual clauses and on the EU-US Data Privacy Framework</td><td>Sections 12 and 14</td></tr>
 <tr><td><strong>Your email app</strong></td><td>Only if you tap "Report this ad"</td><td>Parigo opens an email to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with a ready-made subject. <strong>It adds no data about you or your device</strong>: only what you write and what your email service sends goes</td><td>Section 5</td></tr>
 <tr><td><strong>The channel you choose for sharing</strong></td><td>When you send an invitation, a group file, a summary or a payment request</td><td>What you send</td><td>Section 10</td></tr>
@@ -249,21 +249,17 @@ If you save import rules (for example, "always use this category"), they are sto
 backups you export, and may contain text from the description the bank puts on the statement (section 3).</p>
 <h2 id="8-exchange-rate-lookups">8. Exchange-rate lookups</h2>
 <ul>
-<li><strong>When:</strong> only when preparing or editing an expense or an income in a currency different from your account's or
-group's, if you have not typed the rate yourself. The lookup starts when the form is prepared, without waiting for you to
-save, and can happen even if you later cancel it. The first time, the app explains it and asks for your permission. You
-can turn it off in Settings and type rates by hand. This lookup is available at any age.</li>
-<li><strong>What is sent:</strong> the date of the expense and the currency codes. Amounts, descriptions, names and categories are
-<strong>never</strong> sent. The lookup adds no further identifiers of the user or the device; the provider receives the IP address
-needed for the connection.</li>
-<li><p><strong>To whom:</strong> free public services, over an encrypted connection (HTTPS):</p>
+<li>Parigo 1.1.1 and 1.2.0 first use Frankfurter to convert expenses and income in another currency. Version 1.3.0 adds the European Central Bank (ECB) daily bulletin and the reference currency.</li>
+<li>Your reference currency preference is stored on your device. Its code may be included in the requests described below. When you add or edit an expense or income in another currency, Parigo may look up a rate to convert it to the account or group currency. For new entries, Parigo may also look up the equivalent in your reference currency if it differs from both the original and the account or group currency. This includes payments in the account or group currency itself and conversions where you entered the rate manually. This can happen before you save, even if you cancel.</li>
+<li>Parigo asks before the first lookup. If you previously allowed lookups before the European Central Bank was added, it will ask again. Without permission, online lookups and the additional estimate are disabled. If you declined, lookups stay off. You can change this in Settings → Currencies and enter the account or group rate manually. This lookup is available at any age.</li>
+<li><p>Services receive your IP address and technical data needed for the connection. Parigo does not send amounts, descriptions, names, categories or ledger identifiers. Parigo does not add user or device identifiers to these requests. Requests are free and use HTTPS.</p>
 <ul>
-<li>First Frankfurter (<code>api.frankfurter.dev</code>), an open-source project that publishes the European Central Bank's
-reference rates and states on its website that it does not collect or log personal data, IP addresses or request
+<li>For today on mobile, Parigo 1.3.0 first tries to download the European Central Bank daily bulletin (<code>www.ecb.europa.eu</code>). It does not send the entry date or currency pair to the bank. Calculations take place on your device. We have not verified how long the ECB retains connection logs.</li>
+<li>For other dates, on the web, or if the ECB download fails or lacks today's rate (for example, at weekends), the date and both currency codes go to Frankfurter (<code>api.frankfurter.dev</code>), which distributes European Central Bank reference rates. Frankfurter states on its website that it does not collect or log personal data, IP addresses or request
 URLs (read on 19-11-2026; its own statement, not independently verified). It does not say who operates it or in
 which country, nor what transfer safeguards it uses; it sits behind Cloudflare, which sees the IP as with any
 connection (<a href="https://frankfurter.dev/">https://frankfurter.dev/</a>).</li>
-<li>If it fails or lacks the currency, a set of public exchange-rate files served by jsDelivr (<code>cdn.jsdelivr.net</code>),
+<li>If Frankfurter fails or lacks the rate, Parigo requests public exchange-rate files served by jsDelivr (<code>cdn.jsdelivr.net</code>),
 operated by Volentio JSD Limited (England and Wales). According to its policy, it logs the IP and the addresses
 visited, keeps non-aggregated data for a shorter period until it is analysed and deleted, keeps aggregated data
 without limit and cites no specific transfer safeguards
@@ -277,8 +273,7 @@ a fallback, on standard contractual clauses (<a href="https://www.cloudflare.com
 on your device. These providers may process your IP outside the European Economic Area and we do not control how long
 they keep it.</p></li>
 <li><strong>What those services see:</strong> as with any connection, the IP address and technical details. We do not receive them.</li>
-<li><strong>What Parigo does with the answer:</strong> it stores the applied rate, its date and its source with the expense on your
-device. These are daily reference rates, not your bank's, and you can correct them.</li>
+<li><strong>What Parigo does with the answer:</strong> it stores the rate applied to the account or group, its date and its source with the entry on your device. You can correct the rate. The additional estimate does not change your balance.</li>
 </ul>
 <h2 id="9-passphrase-protection-and-private-backups">9. Passphrase protection and private backups</h2>
 <ul>
@@ -381,8 +376,7 @@ current year.</p>
 <li><strong>Not answered:</strong> no third-party advertising or purchase service is started, there is no advertising and purchases
 are not available; the question is required to continue. Settings says: "Your birth year is missing. Until you enter
 it, Parigo shows no ads and in-app purchases are unavailable." All it can use over the network is the optional
-exchange-rate lookup (section 8, which asks for permission first and sends no data about you beyond the IP address
-that any connection involves) and opening the web pages of the policy, the terms and support.</li>
+exchange-rate lookup (section 8 explains the data sent to each service and the permission required beforehand) and opening the web pages of the policy, the terms and support.</li>
 <li><strong>Under 16:</strong> Parigo shows the banner, in the same places as to everyone else, and offers the "No ads" purchase. It
 asks Google for ads with the treatment for children, with G-rated content, non-personalised and in limited ads mode,
 and queries Google (UMP) indicating that you are under the age of consent: <strong>the consent form is not shown to you and
@@ -479,8 +473,7 @@ with the same balancing and the same right to object.</li>
 </ul></li>
 </ul></li>
 <li><strong>Looking up exchange rates:</strong> legitimate interest in providing the optional feature you turn on, with the least
-possible information. The permission the app asks for before the first lookup informs you and lets you decide; we do
-not hand over data about you beyond the IP address the provider sees on any connection (section 8).</li>
+possible information. The permission the app asks for before the first lookup informs you and lets you decide. Section 8 details what each service receives.</li>
 <li><strong>Opening the web pages (policy, terms, support):</strong> legitimate interest in publishing them and keeping them secure;
 GitHub logs the IP of visitors for security purposes, according to its documentation.</li>
 </ul>

@@ -34,8 +34,8 @@
 <main id="contenido">
 <div class="envoltorio texto">
 <h1 id="politica-de-privacidad-de-parigo">Política de privacidad de Parigo</h1>
-<p>Última actualización: 17 de diciembre de 2026</p>
-<p>Esta política vale para Parigo 1.1.1 y 1.2.0 en iOS (iPhone).</p>
+<p>Última actualización: 23 de diciembre de 2026</p>
+<p>Esta política vale para Parigo 1.1.1, 1.2.0 y 1.3.0 en iOS (iPhone).</p>
 <h2 id="1-en-pocas-palabras">1. En pocas palabras</h2>
 <ul>
 <li>Parigo es un cuaderno: una lista de gastos y cuentas que apuntas tú. <strong>No gestiona tu dinero, no mueve euros y no se
@@ -121,7 +121,7 @@ edad, con las diferencias que se indican.</p>
 <tr><td><strong>Google</strong> (anuncios, AdMob)</td><td>Una vez contestada la edad, a cualquier edad, si no has comprado «Sin anuncios» y hay a la vista la zona de anuncio (al pie de Inicio, Grupos, Fijos, Ajustes y las pantallas de lectura), y solo cuando el SDK de Google indica que se pueden pedir anuncios (con 16 años o más, después de tu elección en el formulario o donde no se exige)</td><td>Según la documentación de Google, el SDK de anuncios puede tratar: registros de fallos, datos de rendimiento, identificadores de dispositivo, datos de los anuncios que ves, ubicación aproximada deducida de la IP e interacciones con la app y los anuncios, como aperturas y pulsaciones. Con el tratamiento para niños (menos de 16 años) y con el de adolescentes (16 y 17 años) Google desactiva los anuncios personalizados y el remarketing; no detalla qué otros datos deja de tratar. <strong>Con los anuncios limitados</strong> (menos de 16 años, o 16 o más si rechazas el formulario) Google indica que no se usan identificadores publicitarios ni perfiles, pero el SDK <strong>sigue recibiendo la dirección IP y datos técnicos del dispositivo</strong> y puede usar almacenamiento en el dispositivo para detectar tráfico no válido</td><td>Apartado 5</td></tr>
 <tr><td><strong>RevenueCat</strong></td><td>Una vez contestada la edad, a cualquier edad. Al abrir Parigo y al volver a ella, al cargar los precios, y al comprar o restaurar. También si nunca compras</td><td>Un identificador aleatorio, los datos de tu compra (el recibo que da Apple y sus fechas), el modelo de dispositivo y la versión de iOS, la versión de Parigo, el idioma y, cuando están disponibles, el país de la tienda de aplicaciones y el identificador del dispositivo para proveedores de iOS (IDFV), el estado del permiso de seguimiento de iOS (que Parigo no pide) y los datos técnicos de la conexión, como la dirección IP</td><td>Apartado 6</td></tr>
 <tr><td><strong>Apple</strong> (App Store)</td><td>Al comprar o restaurar «Sin anuncios»</td><td>Lo que Apple gestiona con tu cuenta de Apple</td><td>Apartado 6</td></tr>
-<tr><td><strong>Servicios públicos de tipos de cambio</strong></td><td>Solo al preparar o editar un gasto o un ingreso en otra divisa, si has permitido la consulta y hace falta obtener el tipo. Puede ocurrir aunque después canceles el formulario, y a cualquier edad</td><td>La fecha y los códigos de divisa; como en toda conexión, tu dirección IP</td><td>Apartado 8</td></tr>
+<tr><td><strong>Servicios públicos de tipos de cambio</strong></td><td>Con permiso, al preparar o editar un gasto o ingreso que requiera conversión o al consultar su equivalencia en la divisa de referencia al crear la anotación. A cualquier edad, incluso si luego cancelas</td><td>Dirección IP y datos técnicos. Según el servicio, también la fecha y uno o dos códigos de divisa. El BCE recibe la petición del boletín sin fecha del movimiento ni divisas</td><td>Apartado 8</td></tr>
 <tr><td><strong>El servicio donde están alojadas estas páginas</strong></td><td>Si abres desde la app la política, las condiciones o el soporte, a cualquier edad</td><td>Lo que ve cualquier web: tu IP y datos técnicos del navegador. Las páginas están alojadas en GitHub Pages (GitHub, Inc.), que registra y guarda la dirección IP de quien las visita con fines de seguridad, según su documentación, sin indicar el plazo. GitHub basa las transferencias internacionales en cláusulas contractuales tipo y en el Marco de Privacidad de Datos UE-EE. UU.</td><td>Apartados 12 y 14</td></tr>
 <tr><td><strong>Tu programa de correo</strong></td><td>Solo si pulsas «Denunciar este anuncio»</td><td>Parigo abre un correo para <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> con un asunto ya escrito. <strong>No añade ningún dato tuyo ni de tu dispositivo</strong>: solo va lo que tú escribas y lo que tu correo envía</td><td>Apartado 5</td></tr>
 <tr><td><strong>El canal que elijas para compartir</strong></td><td>Cuando envías una invitación, un fichero de grupo, un resumen o una petición de pago</td><td>Lo que tú envías</td><td>Apartado 10</td></tr>
@@ -259,21 +259,17 @@ compartir. Si guardas reglas de importación (por ejemplo, «usar siempre esta c
 en las copias privadas que exportes, y pueden contener texto del concepto que pone el banco (apartado 3).</p>
 <h2 id="8-consulta-de-tipos-de-cambio">8. Consulta de tipos de cambio</h2>
 <ul>
-<li><strong>Cuándo:</strong> únicamente al preparar o editar un gasto o un ingreso en una divisa distinta de la de tu cuenta o grupo, si
-no has escrito tú el tipo. La consulta empieza al preparar el formulario, sin esperar a que guardes, y puede ocurrir
-aunque después lo canceles. La primera vez la app te lo explica y te pide permiso. Puedes desactivarlo en Ajustes
-y escribir los tipos a mano. Esta consulta está disponible a cualquier edad.</li>
-<li><strong>Qué se envía:</strong> la fecha del gasto y los códigos de las divisas. <strong>Nunca</strong> importes, conceptos, nombres ni
-categorías. La consulta no incorpora identificadores adicionales del usuario o del dispositivo; el proveedor recibe la
-IP necesaria para la conexión.</li>
-<li><p><strong>A quién:</strong> a servicios públicos y gratuitos, por conexión cifrada (HTTPS):</p>
+<li>Parigo 1.1.1 y 1.2.0 consultan primero a Frankfurter para convertir gastos e ingresos en otra divisa. La versión 1.3.0 añade la consulta del boletín del Banco Central Europeo (BCE) y la divisa de referencia.</li>
+<li>Tu elección de divisa de referencia se guarda en tu dispositivo. Su código puede formar parte de las consultas descritas abajo. Al crear o editar un gasto o ingreso en otra moneda, Parigo puede consultar el tipo para convertirlo a la divisa de la cuenta o grupo. Al crear una anotación también puede consultar el equivalente en tu divisa de referencia si es distinta de la moneda original y de la cuenta o grupo. Esto incluye pagos en la propia moneda de la cuenta o grupo y conversiones cuyo tipo has escrito a mano. Puede hacerlo antes de guardar aunque después canceles.</li>
+<li>Parigo te pide permiso antes de consultar por primera vez. Si habías autorizado las consultas antes de añadir el Banco Central Europeo, te lo pedirá de nuevo. Sin permiso no se consultan tipos de cambio en internet y la equivalencia adicional queda desactivada. Si rechazaste las consultas, siguen desactivadas. Puedes cambiarlo en Ajustes → Divisas y escribir a mano el tipo de la cuenta o grupo. Esta consulta está disponible a cualquier edad.</li>
+<li><p>Los servicios reciben la dirección IP y los datos técnicos necesarios para la conexión. Parigo no les envía importes, conceptos, nombres, categorías ni identificadores del libro. Parigo no añade identificadores de usuario ni de dispositivo a estas peticiones. Las consultas son gratuitas y se realizan por HTTPS.</p>
 <ul>
-<li>Primero a Frankfurter (<code>api.frankfurter.dev</code>), un proyecto de código abierto que publica los tipos de referencia del
-Banco Central Europeo y que dice en su web que no registra datos personales, direcciones IP ni las direcciones
+<li>En la versión 1.3.0, para el día de hoy en el móvil, Parigo intenta descargar el boletín diario del Banco Central Europeo (<code>www.ecb.europa.eu</code>). No se envían al banco la fecha del movimiento ni las divisas. Parigo hace el cálculo en el dispositivo. No hemos verificado cuánto tiempo conserva el BCE los registros de conexión.</li>
+<li>Para otras fechas, en la web o si falla la descarga del BCE o falta el cambio de hoy (por ejemplo, durante el fin de semana), se envían la fecha y los códigos de las dos divisas a Frankfurter (<code>api.frankfurter.dev</code>), que distribuye tipos de referencia del Banco Central Europeo. Frankfurter dice en su web que no registra datos personales, direcciones IP ni las direcciones
 consultadas (leído el 19-11-2026; declaración suya, no verificada de forma independiente). No indica quién lo opera
 ni en qué país, ni garantías de transferencia; está detrás de Cloudflare, que ve la IP como en toda conexión
 (<a href="https://frankfurter.dev/">https://frankfurter.dev/</a>).</li>
-<li>Si falla o no tiene la divisa, a un conjunto de ficheros públicos de tipos de cambio servidos por jsDelivr
+<li>Si Frankfurter falla o no ofrece el cambio, Parigo consulta ficheros públicos de tipos de cambio servidos por jsDelivr
 (<code>cdn.jsdelivr.net</code>), operado por Volentio JSD Limited (Inglaterra y Gales). Según su política, registra la IP y las
 direcciones visitadas, guarda los datos sin agregar durante un tiempo más corto hasta analizarlos y borrarlos,
 conserva los agregados sin límite y no cita garantías concretas de transferencia
@@ -288,8 +284,7 @@ extensiones de Suiza y el Reino Unido) y, como respaldo, en cláusulas contractu
 dispositivo. Estos proveedores pueden tratar tu IP fuera del Espacio Económico Europeo y no controlamos su
 conservación.</p></li>
 <li><strong>Qué ven esos servicios:</strong> como en toda conexión, la dirección IP y los datos técnicos. Nosotros no los recibimos.</li>
-<li><strong>Qué hace Parigo con la respuesta:</strong> guarda en tu dispositivo el tipo aplicado, su fecha y su origen junto al gasto.
-Son tipos diarios de referencia, no los de tu banco, y puedes corregirlos.</li>
+<li><strong>Qué hace Parigo con la respuesta:</strong> guarda en tu dispositivo el tipo aplicado a la cuenta o grupo, su fecha y su origen junto al movimiento. Puedes corregir el tipo. La equivalencia adicional es orientativa y no modifica el saldo.</li>
 </ul>
 <h2 id="9-proteccion-con-frase-y-copias-privadas">9. Protección con frase y copias privadas</h2>
 <ul>
@@ -392,8 +387,7 @@ prudente, como si aún no hubieras cumplido años en el año en curso.</p>
 <li><strong>Sin contestar:</strong> no se pone en marcha ningún servicio de terceros de publicidad ni de compras, no hay publicidad y
 las compras no están disponibles; la pregunta es obligatoria para seguir. Ajustes lo dice: «Falta tu año de
 nacimiento. Hasta que lo indiques, Parigo no muestra anuncios y las compras no están disponibles.» Lo único de red
-que puede usar es la consulta opcional de tipos de cambio (apartado 8, que pide permiso antes y no envía datos tuyos
-más allá de la IP inevitable de la conexión) y abrir las páginas web de la política, las condiciones y el soporte.</li>
+que puede usar es la consulta opcional de tipos de cambio (apartado 8, que detalla los datos de cada consulta y el permiso previo) y abrir las páginas web de la política, las condiciones y el soporte.</li>
 <li><strong>Menos de 16 años:</strong> Parigo muestra el banner, en los mismos sitios que a los demás, y ofrece la compra «Sin
 anuncios». Pide a Google anuncios con el tratamiento para niños, con contenido de clasificación G, sin personalizar y
 en el modo de anuncios limitados, y consulta a Google (UMP) indicando que eres menor de la edad de consentimiento:
@@ -495,8 +489,7 @@ personalizados, con la misma ponderación y el mismo derecho de oposición.</li>
 </ul></li>
 </ul></li>
 <li><strong>Consultar tipos de cambio:</strong> interés legítimo en prestar la función opcional que activas, con la mínima información
-posible. El permiso que pide la app antes de la primera consulta te informa y te deja decidir; no cedemos datos tuyos
-más allá de la IP que ve el proveedor en toda conexión (apartado 8).</li>
+posible. El permiso que pide la app antes de la primera consulta te informa y te deja decidir. El apartado 8 detalla qué datos recibe cada servicio.</li>
 <li><strong>Abrir las páginas web (política, condiciones, soporte):</strong> interés legítimo en publicarlas y mantenerlas seguras;
 GitHub registra la IP de quien las visita con fines de seguridad, según su documentación.</li>
 </ul>
