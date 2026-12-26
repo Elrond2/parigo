@@ -46,3 +46,5 @@
   .pag-home .ejemplo p { margin-bottom: .45rem; }
   .pag-home .ejemplo h2 { margin-bottom: .4rem; }
 }
+
+.pag-calculator .ejemplo { border: 1px solid var(--borde); margin-block: 1.5rem; }

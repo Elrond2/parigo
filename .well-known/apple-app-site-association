@@ -1,0 +1,19 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "A8ABCLZJ2Z.app.parigo.movil"
+        ],
+        "components": [
+          {
+            "/": "/join"
+          },
+          {
+            "/": "/join.html"
+          }
+        ]
+      }
+    ]
+  }
+}

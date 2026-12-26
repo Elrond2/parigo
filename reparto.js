@@ -17,9 +17,14 @@
     return node;
   }
   const result = box.querySelector('.resultado');
+  const open = box.hasAttribute('data-abierta');
   const start = button(t('Calcular mi reparto', 'Split my expenses'), edit);
-  result.after(element('p'));
-  result.nextElementSibling.append(start);
+  if (open) {
+    edit();
+  } else {
+    result.after(element('p'));
+    result.nextElementSibling.append(start);
+  }
 
   function edit() {
     const rows = element('div');
@@ -32,17 +37,54 @@
     title.textContent = t('Calculadora de gastos', 'Expense calculator');
     title.nextElementSibling.textContent = t('Nombre y total pagado en euros', 'Name and total paid in euros');
     const note = element('p', t(
-      'Reparto a partes iguales. Si sobran céntimos, las primeras personas de la lista pagan un céntimo más cada una. Los datos se quedan en esta página.',
-      'Equal shares. If there are leftover cents, the first people listed pay one extra cent each. Your entries stay on this page.'), 'nota');
+      'Reparto a partes iguales. Si sobran céntimos, las primeras personas de la lista pagan un céntimo más cada una. Los datos se quedan en esta página salvo que copies o compartas el resultado.',
+      'Equal shares. If there are leftover cents, the first people listed pay one extra cent each. Your entries stay on this page unless you copy or share the result.'), 'nota');
     const labels = element('div', '', 'fila nota');
     labels.append(element('span', t('Nombre', 'Name')), element('span', t('Pagado (€)', 'Paid (€)')), element('span'));
-    box.querySelector('dl').replaceWith(labels, rows, controls);
-    start.parentElement.replaceWith(note);
+    box.querySelector(open ? '.campos' : 'dl').replaceWith(labels, rows, controls);
+    if (open) result.after(note);
+    else start.parentElement.replaceWith(note);
     result.setAttribute('role', 'status');
     result.textContent = '';
-    rows.addEventListener('input', () => { result.textContent = ''; });
-    function update() {
+    const actions = element('div', '', 'controles');
+    const status = element('p', '', 'nota');
+    status.setAttribute('role', 'status');
+    let shareText = '';
+    const copy = button(t('Copiar resultado', 'Copy result'), async () => {
+      const text = shareText;
+      if (!text) return;
+      status.textContent = '';
+      try {
+        await navigator.clipboard.writeText(text);
+        if (shareText === text) status.textContent = t('Copiado', 'Copied');
+      } catch {
+        if (shareText === text) status.textContent = t('No se pudo copiar. Selecciona el resultado para copiarlo.', 'Could not copy. Select the result to copy it.');
+      }
+    });
+    actions.append(copy);
+    if (typeof navigator.share === 'function') {
+      actions.append(button(t('Compartir', 'Share'), async () => {
+        const text = shareText;
+        if (!text) return;
+        try {
+          await navigator.share({text});
+        } catch (error) {
+          if (error.name !== 'AbortError' && shareText === text) {
+            status.textContent = t('No se pudo compartir.', 'Could not share.');
+          }
+        }
+      }));
+    }
+    result.after(actions, status);
+    function clear() {
       result.textContent = '';
+      shareText = '';
+      status.textContent = '';
+      for (const action of actions.children) action.disabled = true;
+    }
+    rows.addEventListener('input', clear);
+    function update() {
+      clear();
       add.disabled = rows.childElementCount >= 12;
       [...rows.children].forEach((row, i) => {
         const [name, paid, remove] = row.children;
@@ -59,6 +101,7 @@
       name.maxLength = 28;
       name.placeholder = t('Nombre', 'Name');
       const paid = element('input');
+      paid.placeholder = t('0,00', '0.00');
       paid.inputMode = 'decimal';
       paid.value = amount;
       for (const input of [name, paid]) {
@@ -76,6 +119,7 @@
       return name;
     }
     function split() {
+      clear();
       const names = [], amounts = [];
       for (const row of rows.children) {
         const [name, paid] = row.children;
@@ -113,11 +157,20 @@
         return es ? names[from] + ' paga ' + euros + ',' + cents + ' € a ' + names[to]
           : names[from] + ' pays ' + names[to] + ' €' + euros + '.' + cents;
       }).join('\n') || t('Las cuentas están saldadas.', 'All settled.');
+      shareText = result.textContent + '\n\n' + t(
+        'Calculado en https://parigo.app/calculadora-gastos/',
+        'Calculated at https://parigo.app/en/expense-calculator/');
+      for (const action of actions.children) action.disabled = false;
     }
-    const first = append('Ana', '120');
-    append('Teo', '60');
-    append('Sol', '0');
-    first.focus();
-    first.select();
+    if (open) {
+      append('', '');
+      append('', '');
+    } else {
+      const first = append('Ana', '120');
+      append('Teo', '60');
+      append('Sol', '0');
+      first.focus();
+      first.select();
+    }
   }
 })();
