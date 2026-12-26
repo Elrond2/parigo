@@ -28,22 +28,37 @@
 <header class="cabecera">
   <div class="envoltorio barra">
     <a class="marca" href="../../en/index.html"><img src="../../icon-512.png" width="32" height="32" alt=""><span>Parigo</span></a>
-    <nav aria-label="Main"><a href="../../en/support/index.html">Support</a><a href="../../en/privacy/index.html" aria-current="page">Privacy</a><a href="../../en/terms/index.html">Terms</a><a href="../../privacidad/index.html" lang="es" hreflang="es">Español</a></nav>
+    <nav aria-label="Main"><a href="../../en/download/index.html">Download</a><a href="../../en/support/index.html">Support</a><a href="../../en/privacy/index.html" aria-current="page">Privacy</a><a href="../../en/terms/index.html">Terms</a><a href="../../privacidad/index.html" lang="es" hreflang="es">Español</a></nav>
   </div>
 </header>
 <main id="contenido">
 <div class="envoltorio texto">
 <h1 id="parigo-privacy-policy">Parigo privacy policy</h1>
-<p>Last updated: 23 December 2026</p>
-<p>This policy applies to Parigo 1.1.1, 1.2.0 and 1.3.0 on iOS (iPhone).</p>
+<p>Last updated: 26 December 2026</p>
+<p>This policy describes Parigo 1.4.0 on iOS (iPhone). If you use an earlier version, these points differ:</p>
+<ul>
+<li>The year of birth is asked for the first time the app opens, and you must answer to continue.</li>
+<li>To share a group, you first need to turn on passphrase protection.</li>
+<li>Version 1.2.0 and earlier do not contact the European Central Bank and have no reference currency.</li>
+<li>Groups are shared only through files. "Update automatically", its server and the invitation links that open Parigo
+from parigo.app (section 10) arrive with version 1.4.0.</li>
+<li>In version 1.2.0, if your age range changes, Google may keep a previous consent choice.</li>
+</ul>
+<p>The support page describes version 1.2.0, available on the App Store.</p>
+<p>If you test Parigo before it reaches the App Store, using Apple's TestFlight app, please also read "Test versions" in
+section 4.</p>
 <h2 id="1-in-short">1. In short</h2>
 <ul>
 <li>Parigo is a notebook: a list of expenses and accounts that you enter yourself. <strong>It does not manage your money, does not
 move euros and does not connect to banks.</strong></li>
 <li><strong>What you enter is stored only on your device:</strong> transactions, accounts and groups, and the transactions you confirm
-when importing a bank file. There is no user account and no server of ours. We cannot see it.</li>
-<li>The first time it opens, Parigo asks for your <strong>year of birth</strong>. You must answer, it is stored only on your device, and
-you can correct it later in Settings. <strong>Until you answer, Parigo does not start any third-party advertising or
+when importing a bank file. There is no user account and we cannot see it, except what you voluntarily send
+us by email or TestFlight.
+The exception is shared groups that update on their own: their changes pass, encrypted, through a server
+(section 10).</li>
+<li>After you enter your first expense, Parigo asks on Home for your <strong>year of birth</strong> so that it knows which ads it can
+show you. You can answer, leave it for later or not answer at all: the app works the same. The year is stored only on
+your device and you can change it in Settings. <strong>Until you answer, Parigo does not start any third-party advertising or
 purchase service</strong> (neither Google's consent form, nor AdMob, nor RevenueCat). <strong>Once you have answered, they may be started at any age</strong>, with different protections depending on age (sections 5
 and 13): RevenueCat at start-up, Google's form once the app confirms you have not bought "No ads", and AdMob when an
 ad area is on screen.</li>
@@ -55,16 +70,18 @@ identifiers or profiles, but Google's SDK still receives the IP address and tech
 on the device to detect invalid traffic (fraud); this is explained in section 5. <strong>16 or over:</strong> where needed, Google
 first shows you a consent form, and Parigo only requests ads when Google's SDK indicates that it may: after you have
 made your choice in the form or where the form is not required. <strong>Declining in the form does not remove the ads:</strong>
-Google may serve limited ads in line with your choice (at 16 and 17, also with its treatment for adolescents).
+Google may serve limited ads or none, in line with your choice (at 16 and 17, also with its treatment for adolescents).
 Removing the ads is what the "No ads" purchase does. The app <strong>does not ask for iOS's tracking permission</strong> (ATT) and
 does not access the advertising identifier (IDFA).</li>
-<li>There is an <strong>optional one-time "No ads" purchase</strong> (a single payment, no renewals), at any age once the age question
+<li>There is an <strong>optional one-time "No ads" purchase</strong> (a single payment, no renewals; TestFlight purchases are for
+testing, section 4), at any age once the age question
 has been answered. Apple charges for it and manages it; if you are a minor, it is controlled by the Apple account and
 the terms of use require the authorisation of whoever holds your parental authority or guardianship. RevenueCat checks
 whether you have it using a random identifier of the app, with no name or email.</li>
 <li><strong>Parigo does not send Google or RevenueCat the content of your accounts, transactions, amounts, names or groups.</strong>
 They do receive the technical and purchase data described in sections 4 to 6.</li>
-<li>Sharing a group is an exchange of files that you do by hand. Parigo does not sync anything on its own.</li>
+<li><strong>When you share a group you choose how changes travel:</strong> on their own, encrypted, through a server in the European
+Union, or in files that you send. Parigo cannot read them. <strong>Anyone with the group link can</strong> (section 10).</li>
 <li><strong>Reminders</strong> for recurring costs are optional (they come switched off) and are notifications from the device itself:
 no server, no account. Exporting your transactions to CSV or PDF is also done on your device.</li>
 </ul>
@@ -76,7 +93,7 @@ Sevilla (España). Tax ID (NIF): 30263193T. Contact: <a href="mailto:soporte@par
 <p>What you enter is stored on the device itself, in the app's private storage, which other apps cannot access: accounts and
 their opening balance, transactions (amounts, dates, descriptions, categories), budgets, goals, groups and the names you
 type for their participants, recurring costs and income (personal ones too), import rules (see below) and your
-settings. Your <strong>year of birth</strong> (section 13) is also stored here, and only here: it is sent to nobody and is not
+settings. If you provide it, your <strong>year of birth</strong> (section 13) is also stored here, and only here: it is sent to nobody and is not
 included in private backups or exports.</p>
 <p><strong>Import rules.</strong> If, when reviewing a statement, you choose "Always use this category for transactions like this one",
 Parigo saves a rule: a condition text and the category. The condition is text derived from the description the bank puts
@@ -93,7 +110,31 @@ the alert". <strong>Alerts already scheduled keep appearing when the app is lock
 have turned that on) may be visible on the device's lock screen. When you turn them on, iOS asks your permission to show
 notifications; Parigo does not ask before that. You can turn them off whenever you like in Settings → "Reminders":
 <strong>turning them off cancels all scheduled alerts</strong>. You can also withdraw the permission in iOS settings. The reminder
-settings are stored only on the device and are not included in private backups.</p>
+settings are stored only on the device and are not included in private backups. Each time you open it, Parigo schedules
+the alerts for the next five weeks, up to 40. If you do not open it in that time, a final alert reminds you to.</p>
+<p><strong>Keys of shared groups.</strong> If you share a group or join one, Parigo stores on your device the keys that encrypt its
+files. It stores them encrypted with another key, which is in your iPhone's keychain: it is not copied to iCloud, does
+not move to another device and can only be read while the iPhone is unlocked. This protects the keys, not the rest of what
+you enter; to encrypt everything, there is passphrase protection (section 9). With the passphrase turned
+on, it also encrypts these keys.</p>
+<p><strong>Auxiliary data.</strong> Parigo also stores a few small notes that do not leave the device and are not included in private
+backups:</p>
+<ul>
+<li>when you made your last backup and how many transactions and expenses it had, to tell you when another one is advisable;</li>
+<li>the first three days on which you entered something and the version in which it suggested rating the app, so as not to
+insist;</li>
+<li>the groups in which it has already suggested sending the summary;</li>
+<li>when you left the year-of-birth question for later;</li>
+<li>whether the last ad consent query was made as a person aged 16 or over, so that the answer is not used with another
+age;</li>
+<li>in groups that update automatically: whether you have it turned on, some codes derived from your phone's identity in the
+group and from the other phones, which version of each was left and received and when, and how many requests have been
+made to the server that day. No names, amounts or keys;</li>
+<li>a log of technical errors.</li>
+</ul>
+<p>The error log stores the date, the version, the type of error and the part of the program where it happened. It contains
+no amounts, descriptions, names or keys. <strong>It is not sent on its own:</strong> you can view it, delete it or share it yourself
+from Settings.</p>
 <p><strong>System backups.</strong> Parigo asks the system <strong>not</strong> to include its data in the iPhone backup or in iCloud. According to
 Apple, that flag is only guidance to the system and does not guarantee that the data will never appear in a backup or on
 a restored device; we cannot guarantee how each version of iOS will act. If the system does not allow it or the app
@@ -102,13 +143,15 @@ recover it is the app's private backup (section 9). <strong>If you lose your pho
 data.</strong></p>
 <h2 id="4-what-leaves-your-device-when-and-to-whom">4. What leaves your device, when and to whom</h2>
 <p>These are all of Parigo's automatic connections. <strong>None sends the content of your accounts, transactions, descriptions,
-amounts, names, groups, statements or files</strong> to our servers (there are none), to Google or to RevenueCat. Separately,
+amounts, names, groups, statements or files</strong> to Google or to RevenueCat, and none sends it to us in a form we can
+read. The only one that carries your content is the one for groups that update on their own, and it is encrypted
+(section 10). Separately,
 there are things you can take out of the device on purpose: a private backup, a CSV or a PDF that you export, a group
 you share, a summary, a payment request, or information you copy to the clipboard. That leaves only if you choose it, and it is explained in sections
 9 and 10. Reminders (section 3) are not a connection: the device itself creates and shows them.</p>
 <p>Before you answer the age question, Parigo does not connect to Google or to RevenueCat. All it can then use over the
-network is the optional exchange-rate lookup (section 8, which asks for permission first) and opening the web pages of
-the policy, the terms and support. Once you have answered, the connections in the table happen at any age, with the
+network is the optional exchange-rate lookup (section 8, which asks for permission first), updating the groups you
+share (section 10) and opening the web pages of the policy, the terms and support. Once you have answered, the connections in the table happen at any age, with the
 differences indicated.</p>
 <div class="tabla" role="region" aria-label="Table" tabindex="0"><table>
 <thead><tr><th scope="col">To whom</th><th scope="col">When</th><th scope="col">What it receives</th><th scope="col">More information</th></tr></thead>
@@ -118,11 +161,22 @@ differences indicated.</p>
 <tr><td><strong>RevenueCat</strong></td><td>Once the age has been answered, at any age. When Parigo opens and when you return to it, when prices load, and when you buy or restore. Also if you never buy</td><td>A random identifier, your purchase data (the receipt Apple provides and its dates), the device model and iOS version, the Parigo version, the language and, when available, the country of the app store and the device identifier for vendors on iOS (IDFV), the status of iOS's tracking permission (which Parigo does not ask for) and technical connection data, such as the IP address</td><td>Section 6</td></tr>
 <tr><td><strong>Apple</strong> (App Store)</td><td>When you buy or restore "No ads"</td><td>What Apple handles with your Apple account</td><td>Section 6</td></tr>
 <tr><td><strong>Public exchange-rate services</strong></td><td>With permission, when adding or editing an expense or income that requires conversion, or looking up its reference currency equivalent for a new entry. At any age, even if you later cancel</td><td>IP address and technical data. Depending on the service, also the date and one or two currency codes. The ECB receives the bulletin request without the entry date or currencies</td><td>Section 8</td></tr>
-<tr><td><strong>The service hosting these pages</strong></td><td>If you open the policy, the terms or support from the app, at any age</td><td>What any website sees: your IP and technical browser details. The pages are hosted on GitHub Pages (GitHub, Inc.), which logs and stores the IP address of visitors for security purposes, according to its documentation, without stating how long. GitHub bases international transfers on standard contractual clauses and on the EU-US Data Privacy Framework</td><td>Sections 12 and 14</td></tr>
+<tr><td><strong>The service hosting these pages</strong></td><td>If you open the policy, the terms or support from the app, or if you open an invitation link in the browser, at any age</td><td>What any website sees: your IP and technical browser details. The pages are hosted on GitHub Pages (GitHub, Inc.), which logs and stores the IP address of visitors for security purposes, according to its documentation, without stating how long. GitHub bases international transfers on standard contractual clauses and on the EU-US Data Privacy Framework</td><td>Sections 12 and 14</td></tr>
+<tr><td><strong>Apple</strong> (rating prompt)</td><td>When Parigo asks iOS to suggest that you rate the app</td><td>Apple shows and handles the prompt. Parigo does not know whether you have rated it or what you wrote</td><td>Apple's policy</td></tr>
 <tr><td><strong>Your email app</strong></td><td>Only if you tap "Report this ad"</td><td>Parigo opens an email to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with a ready-made subject. <strong>It adds no data about you or your device</strong>: only what you write and what your email service sends goes</td><td>Section 5</td></tr>
+<tr><td><strong>Shared groups server</strong> (hosted by Cloudflare)</td><td>Only if a shared group has "Update automatically" turned on or if you open an invitation link in the app: when you open Parigo or return to it, when you leave it with something unsent, when something in the group changes and every 30 seconds while you are viewing it. Also when you turn it off or remove the group, to delete what your phone left. At any age</td><td>The group's content, encrypted on your device (the changes or the whole history, the invitations and the requests to join); identifiers without your name that are derived from the group's key and change with it; the public keys and signatures that verify each request; the version number, the approximate size and the time; and technical connection data, such as your IP address. It does not receive names, amounts or descriptions in readable form, nor the key that opens them</td><td>Sections 10, 12 and 14</td></tr>
+<tr><td><strong>Apple</strong> (TestFlight)</td><td>Only if you are invited to a test version, from invitation onwards</td><td>Invitation status, usage data from the test version, device and crash data, and anything you send as feedback. Apple passes it on to us</td><td>"Test versions", below this table</td></tr>
 <tr><td><strong>The channel you choose for sharing</strong></td><td>When you send an invitation, a group file, a summary or a payment request</td><td>What you send</td><td>Section 10</td></tr>
 </tbody>
 </table></div>
+<p><strong>Test versions (TestFlight).</strong> If you install a test version with TestFlight, Apple automatically collects usage, device
+and crash data and passes it on to us, along with the status of your invitation even before you install it. We also
+receive the comments and screenshots you send. They may contain personal data or what you have entered in Parigo:
+please leave out names, amounts and invitation links.
+Purchases made in a test version are not charged and are not an actual App Store purchase. If you joined through a public link, we do not see your name
+or email in the list of testers. We use this data only to improve Parigo. Apple also handles it under its own policy
+(<a href="https://www.apple.com/legal/privacy/data/en/test-flight/">https://www.apple.com/legal/privacy/data/en/test-flight/</a>). You can stop testing at any time in the TestFlight app. App
+Store versions do not go through TestFlight.</p>
 <h2 id="5-ads-and-consent">5. Ads and consent</h2>
 <ul>
 <li><strong>What you see.</strong> If you have answered the year of birth, whatever your age, and have not bought "No ads", a small
@@ -143,14 +197,13 @@ based on your past behaviour, but Google may still use device identifiers or coo
 measure them in aggregate and prevent fraud (in limited ads, according to Google, they are not used for advertising
 purposes; see "Limited ads" below). "Non-personalised" does <strong>not</strong> mean "no data": Google processes
 technical device data and may read or store information on the device to serve the ad.</li>
-<li><p><strong>Age protections.</strong> The first time it opens, Parigo asks for your year of birth and stores it only on your device
-(section 13). From that year it works out your age cautiously and decides as follows:</p>
+<li><p><strong>Age protections.</strong> If you enter your year of birth, Parigo stores it only on your device (section 13). From that year it works out your age cautiously and decides as follows:</p>
 <ul>
 <li><strong>Not answered:</strong> no ads, no purchases, no consent form, no AdMob and no RevenueCat.</li>
 <li><strong>Under 16:</strong> ads with Google's treatment for children (Google's child-directed content tag), with G-rated content,
 non-personalised and in Google's <strong>limited ads mode</strong>, which Parigo expressly turns on. Parigo queries Google (UMP)
 indicating that you are under the age of consent: <strong>the consent form is not shown to you and you are not asked for
-consent.</strong> Parigo also turns off, for minors, Google's publisher first-party identifier (Publisher first-party ID,
+consent.</strong> Parigo also turns off, for under-16s, Google's publisher first-party identifier (Publisher first-party ID,
 "same app key"), which is used to show more relevant ads with app data.</li>
 <li><strong>16 and 17:</strong> ads always non-personalised, with Google's treatment for adolescents (no personalisation and no
 remarketing) and with G-rated content; consent form where it is required.</li>
@@ -185,27 +238,30 @@ as the IP address; Google does not publish a complete list of the identifiers it
 where appropriate, for example where the law requires it (such as in the European Economic Area, the United Kingdom and
 Switzerland), before ads are requested. For under-16s Parigo also queries Google, indicating that they are under the
 age of consent, and they are not shown the form or asked for consent. <strong>Declining does not block the app, oblige you to
-pay or remove the ads:</strong> Google may serve limited ads in line with your choice. According to Google's documentation on
+pay or remove the ads:</strong> Google may serve limited ads or none, in line with your choice. According to Google's documentation on
 its ad serving modes (<a href="https://developers.google.com/admob/ios/privacy/ad-serving-modes">https://developers.google.com/admob/ios/privacy/ad-serving-modes</a>), in that mode no device
 identifiers are used for advertising purposes and the ad is not personalised; the IP address and technical data of the
 request (device type, app and system version, language) are still processed to deliver the ad, and Google uses them
 for technical purposes such as security and the detection of fraud and abuse, which may include the on-device storage
 described in "Limited ads and storage on your device". The legal basis for that case is in section 14. Removing the
 ads is what the "No ads" purchase does (section 6). If you are 16 or over, you can change your choice at any time in
-Settings → "Remove ads" → "Ad privacy options" (shown when Google's form requires it) and in "About this ad". If your age range changes, Parigo checks with Google again using the appropriate restrictions when ads are eligible. In 1.1.1, when you cross the age threshold of 16 in either direction, Parigo tries to clear the choice stored by Google. In 1.2.0, Google may retain an earlier choice. People under 16 do not see the form.</li>
+Settings → "Remove ads" → "Ad privacy options" (shown when Google's form requires it) and in "About this ad". If your age
+range changes, Parigo checks with Google again using the appropriate restrictions when ads are eligible and does not
+fall back on an answer given with another age. People under 16 do not see the form.</li>
 <li><strong>About this ad.</strong> Next to each ad there is a button that explains why you see it and lets you, if you are 16 or over,
 change your choice, and at any age report it or go to "Remove ads" (the purchase, section 6). Reporting opens your
 email app (section 4).</li>
 <li><strong>Who sees no ads.</strong> Anyone who has not yet answered the year-of-birth question and anyone who has bought "No ads".
 <strong>Nobody stops seeing ads for being a minor</strong> or for the age they state. If Parigo cannot confirm your purchase at that
-moment, it does not request ads either. The year-of-birth question is required because, without it, Parigo cannot know
-what type of ad it may request, and until it is answered there are no ads.</li>
+moment, it does not request ads either. Answering the year-of-birth question is voluntary. Without it,
+Parigo cannot know what type of ad it may request, so it requests none.</li>
 <li><strong>If this changes.</strong> Parigo requests non-personalised ads. If it ever requested personalised ones, we would say so here
 first and ask for your permission.</li>
 <li><strong>More information.</strong> How Google handles data: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a></li>
 </ul>
 <h2 id="6-no-ads-purchase">6. "No ads" purchase</h2>
 <ul>
+<li>TestFlight purchases are for testing (section 4).</li>
 <li>The purchase is optional, a one-time payment (no renewals), and you make it with your Apple account. <strong>Apple charges
 and handles the payment:</strong> we receive neither your card nor your name. It removes ads and adds no features. If, because
 of your privacy choice, you already see fewer ads or limited ads, the purchase removes them all; it adds no features.
@@ -244,17 +300,19 @@ where you downloaded it, and uninstalling Parigo does not delete it. Parigo trie
 file picker creates when reading it. Imported transactions are not sent to any server or any SDK. They can leave the
 device only if you export a private backup (section 9) or copy them. Statements and imported transactions are not
 automatically incorporated into shared groups. If you classify a credit from a joint account as a refund of an expense
-related to a group, that expense is reduced or cancelled. That change is included in the group files you decide to share.
+related to a group, that expense is reduced or cancelled. That change reaches the others like any other group change: in
+the files you decide to share or, encrypted, through automatic updates (section 10).
 If you save import rules (for example, "always use this category"), they are stored on your device and in the private
 backups you export, and may contain text from the description the bank puts on the statement (section 3).</p>
 <h2 id="8-exchange-rate-lookups">8. Exchange-rate lookups</h2>
 <ul>
-<li>Parigo 1.1.1 and 1.2.0 first use Frankfurter to convert expenses and income in another currency. Version 1.3.0 adds the European Central Bank (ECB) daily bulletin and the reference currency.</li>
+<li>To convert expenses and income in another currency, Parigo uses the European Central Bank (ECB) daily bulletin and
+other public services. Version 1.2.0 and earlier first use Frankfurter.</li>
 <li>Your reference currency preference is stored on your device. Its code may be included in the requests described below. When you add or edit an expense or income in another currency, Parigo may look up a rate to convert it to the account or group currency. For new entries, Parigo may also look up the equivalent in your reference currency if it differs from both the original and the account or group currency. This includes payments in the account or group currency itself and conversions where you entered the rate manually. This can happen before you save, even if you cancel.</li>
 <li>Parigo asks before the first lookup. If you previously allowed lookups before the European Central Bank was added, it will ask again. Without permission, online lookups and the additional estimate are disabled. If you declined, lookups stay off. You can change this in Settings → Currencies and enter the account or group rate manually. This lookup is available at any age.</li>
 <li><p>Services receive your IP address and technical data needed for the connection. Parigo does not send amounts, descriptions, names, categories or ledger identifiers. Parigo does not add user or device identifiers to these requests. Requests are free and use HTTPS.</p>
 <ul>
-<li>For today on mobile, Parigo 1.3.0 first tries to download the European Central Bank daily bulletin (<code>www.ecb.europa.eu</code>). It does not send the entry date or currency pair to the bank. Calculations take place on your device. We have not verified how long the ECB retains connection logs.</li>
+<li>For today on mobile, Parigo first tries to download the European Central Bank daily bulletin (<code>www.ecb.europa.eu</code>). It does not send the entry date or currency pair to the bank. Calculations take place on your device. We have not verified how long the ECB retains connection logs.</li>
 <li>For other dates, on the web, or if the ECB download fails or lacks today's rate (for example, at weekends), the date and both currency codes go to Frankfurter (<code>api.frankfurter.dev</code>), which distributes European Central Bank reference rates. Frankfurter states on its website that it does not collect or log personal data, IP addresses or request
 URLs (read on 19-11-2026; its own statement, not independently verified). It does not say who operates it or in
 which country, nor what transfer safeguards it uses; it sits behind Cloudflare, which sees the IP as with any
@@ -278,43 +336,82 @@ they keep it.</p></li>
 <h2 id="9-passphrase-protection-and-private-backups">9. Passphrase protection and private backups</h2>
 <ul>
 <li><strong>Optional protection:</strong> you can protect what is stored with a passphrase of your choice. The passphrase is not stored
-anywhere. <strong>There is no passphrase recovery:</strong> if you forget it, nobody, including us, can open that data.</li>
+anywhere. <strong>There is no passphrase recovery:</strong> if you forget it, nobody, including us, can open that data. You do not
+need to turn it on to share a group.</li>
+<li><strong>Without a passphrase:</strong> what you enter stays in the app's private storage, with the protection iOS provides. The keys
+of shared groups are also stored encrypted, as section 3 explains. If that keychain key is missing, for example because
+you moved your data to another iPhone, your expenses are still there, but you will have to join the shared groups
+again.</li>
 <li><strong>Private backup:</strong> you can export a file with everything you have entered, including your import rules. It is
 encrypted by default with a passphrase you type at that moment; to open it on another device you need the file and its
 passphrase. You can choose to export it unencrypted, with a warning: in that case anyone with the file can read it.</li>
 <li><strong>Exporting transactions (CSV or PDF):</strong> you can generate a CSV of your personal transactions, with filters, or a PDF
 report for a period. They are generated on your device and are not sent to any service: you save or share the file
 yourself with the system share sheet. It is not encrypted or protected by the passphrase.</li>
-<li><strong>Group summaries in 1.2.0.</strong> You can share a summary or payment request as text, a PNG image or a PDF. You can also export the full summary as a CSV with details of the group’s current expenses and payments. These formats are not encrypted or protected by your passphrase.</li>
+<li><strong>Group summaries.</strong> You can share a summary or payment request as text, a PNG image or a PDF. You can also export the full summary as a CSV with details of the group’s current expenses and payments. These formats are not encrypted or protected by your passphrase.</li>
 <li>What you do with the file (keep it in a cloud service, send it by email or messaging) is subject to the terms of the
 service you choose. Parigo cannot delete or recover those files.</li>
 <li>Protection does not replace your device lock and does not protect what you have already exported unencrypted (CSV
 files, unencrypted copies, screenshots, clipboard).</li>
 </ul>
 <h2 id="10-sharing-groups">10. Sharing groups</h2>
-<p>You can share a group with other people. In this version it is an <strong>exchange of files that you do by hand</strong>: you send
-them an invitation and, after that, the group's changes in encrypted files, through the channel you choose (messaging,
-email, AirDrop, etc.). There is no server and no automatic sync. To share, you first need to turn on passphrase
-protection. We do not receive those invitations or files and cannot read them.</p>
+<p>You can share a group with other people. You send them an invitation through the channel you choose (messaging, email,
+AirDrop, etc.) and there are two ways to pass on the group's changes. You choose when you share and you can change it
+later on the group's sharing screen.</p>
+<p><strong>Update automatically.</strong> Only in the versions of the app that show this option. It is on when you share a new group and
+you see it before you confirm.</p>
+<ul>
+<li><strong>How it works.</strong> Each phone that has it turned on encrypts the group's content and leaves it on a server. The other
+phones collect it, decrypt it and check who signed it.</li>
+<li><strong>What is left there.</strong> What the others are missing or, if it is small or someone needs it, the group's whole history.
+Also the welcome for each invitation and the requests to join.</li>
+<li><strong>Where they are kept.</strong> On a Cloudflare server in the European Union. The request, with its encrypted content, may
+enter through the Cloudflare data centre closest to you, which may be outside the European Economic Area.</li>
+<li><strong>Who can read them.</strong> The people in the group and <strong>anyone who has the invitation link</strong>, even if you have not yet
+approved their phone. We and Cloudflare do not have the key and cannot read them. Anyone who has the link can also
+delete or replace what is on the server. They cannot change the expenses: each phone keeps its copy, checks the
+signatures and leaves its own content again.</li>
+<li><strong>What the server sees.</strong> Identifiers derived from the group's key that do not say whose they are, public keys and
+signatures to verify each request, how many spaces are in use, their version and approximate size, when they are
+written and the IP address each phone connects from. From that it can estimate how many phones use the group. For
+about ten minutes it also keeps the signature of some requests, so that nobody can repeat them. Parigo's server keeps
+no logs of those connections. Cloudflare may keep a sample, including the IP address (section 12).</li>
+<li><strong>For how long.</strong> What each phone leaves expires after 30 days if it does not renew it, and the server deletes it
+automatically (section 12).</li>
+</ul>
+<p><strong>With files.</strong> If you turn it off, you send the changes yourself in encrypted files. They do not pass through any
+server of ours. Reading them takes both the invitation link and the file.</p>
+<p>In both cases:</p>
 <ul>
 <li><strong>What the others see:</strong> everyone in a shared group sees the names of its participants, the expenses, the payments, the
 amounts, the dates and who made each change. They do not see your personal accounts or anything outside the group.
 Transactions you imported from a bank file are not automatically incorporated into a shared group (the exception for
 refunds is in section 7).</li>
-<li><strong>The invitation contains the group's key.</strong> Anyone who has it can read that group's files: send it only to the people
-taking part, through a private channel.</li>
+<li><strong>The invitation contains the group's key.</strong> Anyone who has it can read the group: with automatic updates the link
+is enough, and with files they also need one of the group's files. Send it only to the people taking part, through
+a private channel.</li>
+<li><strong>Invitation link.</strong> It opens the page <code>parigo.app/join</code>. The key comes after the hash (#) in the link, a part that the
+browser does not send to the server. The page removes it from the address bar, keeps it only in memory while it is open
+and sends it nowhere. To pass it to the app, it copies it to the clipboard when you tap the button. GitHub, which hosts
+the page, receives your IP address and the page visited, as with the rest of the site, but not the key. If you have
+Parigo installed, iOS may open the link directly in the app.</li>
+<li><strong>Files you open with Parigo.</strong> iOS gives the app a copy. Parigo deletes it when you add it or discard it. The original
+stays in the app you opened it from.</li>
 <li><strong>You choose the channel.</strong> The service you use to send the invitation or the files handles them under its own terms;
 the files are encrypted, the invitation is not.</li>
-<li><strong>Removing someone</strong> changes the key for future changes, but does not delete what that person already has on their phone.</li>
+<li><strong>Removing someone</strong> changes the key for future changes, but does not delete what that person already has on their
+phone. What was left on the server with the previous key can be read with the previous link until it is deleted. In
+that same place, the group's phones leave encrypted notices that the key has changed, and renew them. Anyone who has
+the previous link can read in them who is still in the group and the membership changes, but not the new expenses.</li>
 <li>If you enter other people's names in a group, make sure they agree.</li>
 </ul>
-<p><strong>Group covers and summaries in version 1.2.0</strong></p>
+<p><strong>Group covers and summaries</strong></p>
 <p>When you choose a group cover, Parigo receives the image you select through the system picker. It stores a smaller copy on your device. Passphrase protection (section 9) does not cover this thumbnail. Parigo does not send the photo to group members or include it in private backups or exports. When you remove or replace it or remove the group, Parigo tries to delete the local copy. If deletion fails or the app cannot verify it, the copy may remain on the device. The original stays where you kept it.</p>
 <p>Your Home layout, favourite groups and the period selected for each group are preferences on this device. They are not sent to other members.</p>
 <p>Recipients can read and forward a summary or payment request in any of the formats in section 9. Check the names and amounts before sending. Encryption for changes exchanged between devices does not apply to this content when you share it with other apps.</p>
 <h2 id="11-what-parigo-does-not-do">11. What Parigo does not do</h2>
-<p>No user accounts. No server of our own where your data is kept. No usage analytics or crash reports of our own sent to
-anyone. No tracking permission. No sale of your data. No requests for personalised ads. No requests for access to the
+<p>No user accounts. No server where we can read your data. No usage analytics or crash reports of our own sent to
+anyone (in test versions Apple collects them; section 4). No tracking permission. No sale of your data. No requests for personalised ads. No requests for access to the
 device's location, contacts, microphone or camera. Parigo does not request permission to access your photos. The system photo picker provides only the image you select. Apart from what is described in section 4, Parigo makes no
 other connections on its own.</p>
 <p>On iOS, Parigo does not ask for permission for the camera, microphone, contacts, location or tracking, or for full access to your photo library. The only
@@ -330,7 +427,29 @@ replace it. After pasting text, it may also check whether it is unchanged to rem
 clipboard does not leave the device.</p>
 <h2 id="12-retention-and-deletion">12. Retention and deletion</h2>
 <p>Your data stays on your device for as long as you keep it there. You can delete it at any time by deleting the app.
-Exported copies you delete yourself wherever you stored them.</p>
+Exported copies you delete yourself wherever you stored them. After you delete the app, iOS may keep in the keychain the
+key that protects those of the shared groups. That key contains none of your data and, without what the app held, opens
+nothing.</p>
+<p><strong>Shared groups server.</strong> What each phone leaves expires 30 days after the last time it was renewed, and the server
+schedules its automatic deletion. Parigo renews it while you use the group. If you turn off "Update automatically", your phone stops sending and Parigo asks the server
+to delete what it left. If it cannot, it tells you and tries again when you next open the app. To delete it, it needs the
+group's keys stored on your phone: if they are no longer there, because you removed the group, deleted the app or restored
+a backup, it cannot, and what was left expires within the same period. When you remove the group it tries once.
+Turning it off on your phone does not remove what the others leave. What others received from you stays on their phones, and may still be in what they leave on the server. Anyone who had the link
+may have kept a copy, and we cannot delete that one. Request signatures are deleted after about ten minutes.</p>
+<p>The Cloudflare service we use also keeps:</p>
+<ul>
+<li><strong>Recovery copy.</strong> Deleted content may remain for up to 30 more days in the system that allows lost data to be
+recovered. It includes the packets, which stay encrypted, and the technical data that goes with them: identifiers,
+sizes, times and signatures. In normal operation it is no longer delivered to any phone.</li>
+<li><strong>Sample of connections.</strong> For up to about 31 days, with the IP address, the time and the address requested. That
+address carries an identifier calculated from the group's key, which does not reveal which group it is or allow it to
+be read. Parigo can see that sample in its Cloudflare dashboard and only uses it to protect the service and fix faults.</li>
+<li><strong>Internal identifier.</strong> Cloudflare may record outside the European Union, for billing and diagnostics, the identifier
+it gives to the group's space on the server, without its content.</li>
+</ul>
+<p>Parigo's own server keeps no IP addresses or connection logs. Cloudflare processes other technical data under its own
+terms, which do not set a specific period (<a href="https://www.cloudflare.com/trust-hub/gdpr/">https://www.cloudflare.com/trust-hub/gdpr/</a>).</p>
 <p><strong>RevenueCat records</strong> (random identifier and purchase data), from the moment you answer the age question, at any age:</p>
 <ul>
 <li><strong>If you have never bought:</strong> the record is kept for as long as Parigo offers the "No ads" purchase, because it is
@@ -355,6 +474,8 @@ created, uninstall Parigo.</li>
 address in advertising logs after 9 months and cookie information after 18 months. We do not receive that data. The
 Google documentation we have consulted does not say how long the on-device storage that the limited ads mode uses to
 detect invalid traffic is kept (section 5).</p>
+<p><strong>Test versions (TestFlight).</strong> Apple keeps test data under its own policy (section 4). If we download a crash report, a
+comment or a screenshot, we delete our copy once the issue is resolved.</p>
 <p><strong>Web pages.</strong> Visitor logs of the pages hosted on GitHub Pages are kept by GitHub under its own policies; its
 documentation does not state the period.</p>
 <p>An email you sent us is kept for as long as the enquiry lasts and, after that, for at most twelve months, in case it has
@@ -363,7 +484,9 @@ to be reopened or the reply evidenced; after that period we delete it, unless a 
 <p>Parigo is a general-audience app: <strong>it is not directed at children</strong> and sets no minimum age of its own. It does not
 prevent a minor from using it: it works the same at any age and applies, according to the year of birth, the
 protections in this section.</p>
-<p><strong>Age question.</strong> The first time it opens, Parigo asks for your <strong>year of birth</strong>, and you must answer to continue. The
+<p><strong>Age question.</strong> After your first expense, Parigo suggests on Home that you enter your <strong>year of birth</strong>. It also asks
+for it if you are about to buy or restore "No ads". You do not need to answer to use the app: you can choose "Not now" and
+Parigo does not show the notice again for 30 days. The
 text of the question says: "We use this to decide what kind of advertising we can show you. The year is saved only on
 this device." Without that answer, Parigo cannot know what type of ad it may request, and until then it starts no
 third-party advertising or purchase service. Only the year is stored, <strong>only on your device</strong>: it is sent to nobody and
@@ -374,9 +497,8 @@ current year.</p>
 <p><strong>What changes with age:</strong></p>
 <ul>
 <li><strong>Not answered:</strong> no third-party advertising or purchase service is started, there is no advertising and purchases
-are not available; the question is required to continue. Settings says: "Your birth year is missing. Until you enter
-it, Parigo shows no ads and in-app purchases are unavailable." All it can use over the network is the optional
-exchange-rate lookup (section 8 explains the data sent to each service and the permission required beforehand) and opening the web pages of the policy, the terms and support.</li>
+are not available. The rest of the app works the same. All it can use over the network is the optional
+exchange-rate lookup (section 8 explains the data sent to each service and the permission required beforehand), updating the groups you share (section 10) and opening the web pages of the policy, the terms and support.</li>
 <li><strong>Under 16:</strong> Parigo shows the banner, in the same places as to everyone else, and offers the "No ads" purchase. It
 asks Google for ads with the treatment for children, with G-rated content, non-personalised and in limited ads mode,
 and queries Google (UMP) indicating that you are under the age of consent: <strong>the consent form is not shown to you and
@@ -389,7 +511,9 @@ non-personalised, with Google's treatment for adolescents and with G-rated conte
 Google receives an indication derived from your age (not the year).</li>
 <li><strong>18 or over:</strong> the same, but without the treatment for adolescents; in this version, always non-personalised and
 with G-rated content.</li>
-<li><strong>If you change the year</strong> and your age range changes, Parigo checks with Google again using the appropriate restrictions when ads are eligible. In 1.1.1, when you cross the age threshold of 16 in either direction, Parigo tries to clear the choice stored by Google. In 1.2.0, Google may retain an earlier choice. People under 16 do not see the form.</li>
+<li><strong>If you change the year</strong> and your age range changes, Parigo checks with Google again using the
+appropriate restrictions when ads are eligible and does not fall back on an answer given with another age. People under
+16 do not see the form.</li>
 </ul>
 <p><strong>In plain words, if you are under 16:</strong> you will see an advertising banner that is more restricted than the one adults
 see: it is not personalised or based on your behaviour, it is rated G, and you are not asked for any consent. Even so,
@@ -404,15 +528,22 @@ on the consent of anyone under 16:</strong> at those ages no consent is asked fo
 advertising services is the data in section 4.</p>
 <p>If you are a parent or guardian and believe a child has used Parigo without your permission, write to
 <a href="mailto:soporte@parigo.app">soporte@parigo.app</a> with their support code (Settings → Version and legal texts): we will delete their RevenueCat record without undue
-delay. What they enter in the app is only on their device and is deleted by deleting the app. The "No ads" purchase is
+delay. What they enter in the app is on their device and is deleted by deleting the app, except what they have shared in a
+group (sections 10 and 12). The "No ads" purchase is
 offered at any age once the age question has been answered. In the App Store, purchases on a minor's account are
 controlled by the Apple account (Family Sharing, "Ask to Buy"), and the terms of use require the authorisation of
 whoever holds parental authority or guardianship for a minor to buy. "Ask to Buy" in Family Sharing is an example of an
 Apple purchase control: it is not the same as authorisation to process personal data and does not by itself check
 capacity to contract.</p>
 <h2 id="14-your-rights">14. Your rights</h2>
-<p>We do not hold the data you store in Parigo, so we cannot give you access to it, correct it or erase it: you hold it and
-control it on your device. For the data we do process (your email address, if you write to us, and the data of your
+<p>We do not hold the data you store in Parigo, except what you voluntarily send us by email or TestFlight, so we cannot give you access to it, correct it or erase it: you hold it and
+control it on your device. What passes through the shared groups server is encrypted. It carries technical identifiers and
+public keys that do not by themselves tell us whose they are, so we normally cannot locate yours. You withdraw what your
+phone left by turning off "Update automatically", within the limits in section 12, and what others left they withdraw or it
+expires. If you still want to exercise your rights over that data, write to us: we will tell you what additional
+information would be needed to identify it. The same applies to the sample of connections with IP addresses that we can
+see in Cloudflare (section 12): you can ask us for access, erasure or restriction, or object, and we will need the IP
+address and the approximate time to look for it. For the other data we do process (your email address, if you write to us, and the data of your
 purchase that RevenueCat processes, also if you never bought, at any age once the age question has been answered) you
 may exercise your rights
 of access, rectification, erasure, objection, restriction and portability by writing to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a>. We will answer
@@ -458,7 +589,7 @@ all is the "No ads" purchase (section 6).</li>
 <ul>
 <li><strong>If you consent:</strong> the basis is your consent, for what the form describes. You can withdraw it at any time
 (section 5).</li>
-<li><strong>If you choose "Do not consent"</strong> (or manage the options and decline): Google serves limited ads. According to
+<li><strong>If you choose "Do not consent"</strong> (or manage the options and decline): Google may serve limited ads or none. According to
 Google's documentation on its ad serving modes
 (<a href="https://developers.google.com/admob/ios/privacy/ad-serving-modes">https://developers.google.com/admob/ios/privacy/ad-serving-modes</a>), no device identifiers are used for
 advertising purposes and the ad is not personalised; the IP address and technical data of the request (device
@@ -472,18 +603,29 @@ object by writing to <a href="mailto:soporte@parigo.app">soporte@parigo.app</a>;
 with the same balancing and the same right to object.</li>
 </ul></li>
 </ul></li>
+<li><strong>Updating shared groups:</strong> performance of the contract, because it is the feature you choose when you share. If you
+do not want it, you can turn it off and use files. For the data of the other people in the group, legitimate
+interest in keeping those who share the expenses informed; it is encrypted and we cannot read it.</li>
+<li><strong>Protecting the shared groups server:</strong> legitimate interest in preventing abuse and fixing faults, with the sample of
+connections Cloudflare keeps (section 12). We do not combine it with any other data.</li>
+<li><strong>Test versions (TestFlight):</strong> legitimate interest in finding and fixing problems before release. Taking part is
+voluntary and you can stop at any time.</li>
 <li><strong>Looking up exchange rates:</strong> legitimate interest in providing the optional feature you turn on, with the least
 possible information. The permission the app asks for before the first lookup informs you and lets you decide. Section 8 details what each service receives.</li>
 <li><strong>Opening the web pages (policy, terms, support):</strong> legitimate interest in publishing them and keeping them secure;
 GitHub logs the IP of visitors for security purposes, according to its documentation.</li>
 </ul>
-<p><strong>Third parties.</strong> RevenueCat acts as a data processor on our behalf (section 6). Google acts as an independent
+<p><strong>Third parties.</strong> RevenueCat acts as a data processor on our behalf (section 6). So does Cloudflare, for the shared
+groups server (section 10). Google acts as an independent
 controller of the data it processes to show ads, under its controller-to-controller data protection terms
 (<a href="https://business.safety.google/adscontrollerterms/">https://business.safety.google/adscontrollerterms/</a>); Parigo is not its processor, nor is Google ours. For the consent
 form, the Google documentation we have consulted does not expressly state whether it acts as controller or processor;
 what Parigo does is query it before requesting ads, and we refer you to Google's information
 (<a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>).</p>
-<p><strong>Transfers.</strong> The data processed by Google, RevenueCat and GitHub may leave the European Economic Area, in particular
+<p><strong>Transfers.</strong> Cloudflare keeps what shared groups leave in the European Union, although requests, with their encrypted
+content, may pass through data centres elsewhere. For what leaves, it relies on the EU-US Data Privacy Framework and, where that does not apply, on standard contractual clauses
+(<a href="https://www.cloudflare.com/cloudflare-customer-dpa/">https://www.cloudflare.com/cloudflare-customer-dpa/</a>). The data processed by Google, RevenueCat, GitHub and Cloudflare
+may leave the European Economic Area, in particular
 for the United States. Google bases transfers of data from its advertising services on the EU-US Data Privacy Framework
 and, where that does not apply, on standard contractual clauses (<a href="https://business.safety.google/adsdatatransfers/">https://business.safety.google/adsdatatransfers/</a>). For
 RevenueCat, its data processing agreement provides for standard contractual clauses (<a href="https://www.revenuecat.com/dpa">https://www.revenuecat.com/dpa</a>).
@@ -496,7 +638,7 @@ services, section 8.</p>
 </main>
 <footer class="pie">
   <div class="envoltorio">
-    <nav aria-label="Footer"><a href="../../en/support/index.html">Support</a><a href="../../en/privacy/index.html">Privacy</a><a href="../../en/terms/index.html">Terms</a><a href="../../privacidad/index.html" lang="es" hreflang="es">Español</a></nav>
+    <nav aria-label="Footer"><a href="../../en/download/index.html">Download</a><a href="../../en/support/index.html">Support</a><a href="../../en/privacy/index.html">Privacy</a><a href="../../en/terms/index.html">Terms</a><a href="../../privacidad/index.html" lang="es" hreflang="es">Español</a></nav>
     <p>© 2026 Parigo</p>
     <p class="menor">Apple, iPhone and App Store are trademarks of Apple Inc.</p>
   </div>
