@@ -18,7 +18,11 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="portada.css">
-<script defer src="invitacion.js?v=1ce1f06a1c2b"></script>
+<style>
+.pag-join button { font: inherit; font-weight: 700; border: 0; border-radius: 999px; cursor: pointer; }
+.pag-join button:not(.boton) { padding: .8rem 1.4rem; background: #eee8ff; color: #211837; }
+</style>
+<script defer src="invitacion.js?v=e7a09e14ace4"></script>
 </head>
 <body class="pag-join">
 <header class="cabecera">
@@ -32,42 +36,54 @@
 
 <div lang="es">
   <div data-estado="incompleto" hidden>
-    <p>A este enlace le falta una parte: algunos chats cortan los enlaces largos. Copia el mensaje entero, abre Parigo, ve a Grupos, Unirse, y pulsa «Pegar y continuar». Hace falta Parigo 1.4.0 o posterior.</p>
+    <p>Vuelve a abrir el enlace desde el mensaje. Si sigue saliendo este aviso, al enlace le falta una parte: algunos chats cortan los enlaces largos.</p>
+    <p data-accion="app" hidden>En la app: copia el mensaje entero, abre Parigo, ve a Grupos, «Unirse a un grupo», y pulsa «Pegar y continuar». Hace falta Parigo 1.4.0 o posterior: las anteriores no abren estas invitaciones.</p>
+    <p data-accion="web" hidden>En el navegador, sin instalar nada: copia el mensaje entero, abre Parigo con este botón, ve a Grupos, «Unirse a un grupo», y pégalo allí. Tus gastos se guardan en este navegador, no en una cuenta: si estás dentro de otra app, como Instagram, entra en web.parigo.app desde Chrome o Safari.</p>
+    <p data-accion="web" hidden><a class="boton" href="https://web.parigo.app/">Abrir Parigo en el navegador</a></p>
   </div>
-  <div data-estado="android" hidden>
-    <p>Parigo todavía no está en Android. Pide a quien te ha invitado que te envíe el resumen del grupo: lo verás sin instalar nada.</p>
+  <div data-estado="navegador" hidden>
+    <p>Se abre aquí mismo, sin instalar nada y sin cuenta. Tus gastos se guardan en este navegador, no en una cuenta. Si estás viendo esto dentro de otra app, como Instagram, copia el enlace del mensaje y ábrelo en Chrome o en Safari.</p>
+    <p data-accion="navegador" hidden><button type="button" class="boton">Continuar en el navegador</button></p>
   </div>
   <div data-estado="listo">
     <ol>
-      <li><a href="https://apps.apple.com/app/apple-store/id6836279911?pt=129081058&amp;ct=app_invite&amp;mt=8">Descarga Parigo en tu iPhone</a>. Es gratis y no pide cuenta. Hace falta la versión 1.4.0. Si la App Store aún no la ofrece, pide a quien te ha invitado el enlace de la versión de prueba.</li>
+      <li><a href="https://apps.apple.com/app/apple-store/id6836279911?pt=129081058&amp;ct=app_invite&amp;mt=8">Descarga Parigo en tu iPhone o iPad</a>. Es gratis y no pide cuenta. Hace falta la versión 1.4.0 o posterior: las anteriores no abren estas invitaciones. Si la App Store aún no la ofrece, pide a quien te ha invitado el enlace de la versión de prueba o sigue en el navegador, más abajo.</li>
       <li>Vuelve a esta página y pulsa «Copiar y abrir Parigo».</li>
       <li>En Parigo, pulsa «Pegar y continuar».</li>
       <li>Elige quién eres en el grupo. Si Parigo te pide antes un archivo, usa el que te hayan enviado.</li>
     </ol>
     <p data-accion="copiar" hidden><button type="button" class="boton">Copiar y abrir Parigo</button></p>
-    <p role="status" data-copiado="Invitación copiada. Pégala solo en Parigo: lleva la clave del grupo. Si Parigo no se abre, ábrelo tú y ve a Grupos, Unirse." data-fallo="No se ha podido copiar. Cópialo desde el mensaje en el que lo has recibido."></p>
+    <p role="status" data-copiado="Invitación copiada. Pégala solo en Parigo: lleva la clave del grupo. Si Parigo no se abre, ábrelo tú y ve a Grupos, «Unirse a un grupo»." data-fallo="No se ha podido copiar. Cópialo desde el mensaje en el que lo has recibido."></p>
+    <p data-accion="navegador" hidden><button type="button">Continuar en el navegador</button></p>
+    <p>Sin instalar nada. Tus gastos se guardan en este navegador, no en una cuenta: si estás viendo esto dentro de otra app, copia el enlace del mensaje y ábrelo en Safari. Si pasas días sin entrar, Safari puede borrar lo guardado y tendrás que pedir entrar otra vez.</p>
   </div>
-  <p>El enlace es privado: no lo reenvíes. La clave del grupo va en la parte final, que tu navegador no envía a nuestra web. Al pulsar el botón se copia al portapapeles, que Apple puede compartir con tus otros dispositivos si usas el portapapeles universal. <a href="soporte/index.html#web">Qué datos usa esta web</a>.</p>
+  <p>El enlace es privado: no lo reenvíes. La clave del grupo va en la parte final, que tu navegador no envía a nuestra web. Si eliges copiar y abrir Parigo, se copia al portapapeles, que Apple puede compartir con tus otros dispositivos si usas el portapapeles universal. <a href="soporte/index.html#web" target="_blank" rel="noopener">Qué datos usa esta web</a> · <a href="privacidad/index.html" target="_blank" rel="noopener">Política de privacidad</a> · <a href="condiciones/index.html" target="_blank" rel="noopener">Condiciones de uso</a></p>
 </div>
 
 <div lang="en" hidden>
   <div data-estado="incompleto" hidden>
-    <p>Part of this link is missing: some chats cut long links. Copy the whole message, open Parigo, go to Groups, Join, and tap “Paste and continue”. You need Parigo 1.4.0 or later.</p>
+    <p>Open the link from the message again. If you still see this, part of the link is missing: some chats cut long links.</p>
+    <p data-accion="app" hidden>In the app: copy the whole message, open Parigo, go to Groups, “Join a group”, and tap “Paste and continue”. You need Parigo 1.4.0 or later: earlier versions do not open these invitations.</p>
+    <p data-accion="web" hidden>In the browser, with nothing to install: copy the whole message, open Parigo with this button, go to Groups, “Join a group”, and paste it there. Your expenses are stored in this browser, not in an account: if you are inside another app, such as Instagram, go to web.parigo.app in Chrome or Safari.</p>
+    <p data-accion="web" hidden><a class="boton" href="https://web.parigo.app/">Open Parigo in the browser</a></p>
   </div>
-  <div data-estado="android" hidden>
-    <p>Parigo is not on Android yet. Ask the person who invited you to send you the group summary: you can read it without installing anything.</p>
+  <div data-estado="navegador" hidden>
+    <p>It opens right here, with nothing to install and no account. Your expenses are stored in this browser, not in an account. If you are seeing this inside another app, such as Instagram, copy the link from the message and open it in Chrome or Safari.</p>
+    <p data-accion="navegador" hidden><button type="button" class="boton">Continue in the browser</button></p>
   </div>
   <div data-estado="listo">
     <ol>
-      <li><a href="https://apps.apple.com/app/apple-store/id6836279911?pt=129081058&amp;ct=app_invite&amp;mt=8">Download Parigo on your iPhone</a>. It is free and needs no account. You need version 1.4.0. If the App Store does not offer it yet, ask the person who invited you for the test version link.</li>
+      <li><a href="https://apps.apple.com/app/apple-store/id6836279911?pt=129081058&amp;ct=app_invite&amp;mt=8">Download Parigo on your iPhone or iPad</a>. It is free and needs no account. You need version 1.4.0 or later: earlier versions do not open these invitations. If the App Store does not offer it yet, ask the person who invited you for the test version link or continue in the browser, below.</li>
       <li>Come back to this page and tap “Copy and open Parigo”.</li>
       <li>In Parigo, tap “Paste and continue”.</li>
       <li>Choose who you are in the group. If Parigo asks for a file first, use the one you were sent.</li>
     </ol>
     <p data-accion="copiar" hidden><button type="button" class="boton">Copy and open Parigo</button></p>
-    <p role="status" data-copiado="Invitation copied. Paste it only in Parigo: it holds the group key. If Parigo does not open, open it yourself and go to Groups, Join." data-fallo="It could not be copied. Copy it from the message you received."></p>
+    <p role="status" data-copiado="Invitation copied. Paste it only in Parigo: it holds the group key. If Parigo does not open, open it yourself and go to Groups, “Join a group”." data-fallo="It could not be copied. Copy it from the message you received."></p>
+    <p data-accion="navegador" hidden><button type="button">Continue in the browser</button></p>
+    <p>Nothing to install. Your expenses are stored in this browser, not in an account: if you are seeing this inside another app, copy the link from the message and open it in Safari. If you go days without opening it, Safari may delete what is stored and you will need to ask to join again.</p>
   </div>
-  <p>This link is private: do not forward it. The group key is in the last part, which your browser does not send to our website. Tapping the button copies it to the clipboard, which Apple may share with your other devices if you use Universal Clipboard. <a href="en/support/index.html#website">What data this website uses</a>.</p>
+  <p>This link is private: do not forward it. The group key is in the last part, which your browser does not send to our website. Choosing to copy and open Parigo copies it to the clipboard, which Apple may share with your other devices if you use Universal Clipboard. <a href="en/support/index.html#website" target="_blank" rel="noopener">What data this website uses</a> · <a href="en/privacy/index.html" target="_blank" rel="noopener">Privacy policy</a> · <a href="en/terms/index.html" target="_blank" rel="noopener">Terms of use</a></p>
 </div>
 </div>
 </main>
