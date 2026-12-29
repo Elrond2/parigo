@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.parigo.movil",
+      "sha256_cert_fingerprints": [
+        "E2:C6:A2:A4:5D:45:C6:2C:6D:E8:32:47:3F:D8:BF:4F:6A:E6:85:C5:A8:7D:7A:85:E5:C7:23:81:92:99:78:4F",
+        "B0:5E:7A:B4:85:79:97:79:4C:4C:FF:86:72:40:09:2B:AF:18:F2:93:9F:4D:82:6B:11:43:52:28:18:6C:3C:AC",
+        "F3:8F:F6:FB:3E:C0:DC:30:17:69:49:21:4D:21:8B:EE:81:48:92:79:6A:55:29:D3:0D:77:58:39:68:E5:29:88"
+      ]
+    }
+  }
+]
